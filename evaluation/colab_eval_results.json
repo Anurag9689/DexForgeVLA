@@ -1,0 +1,131 @@
+{
+  "num_episodes": 5,
+  "grasp_success_rate": 40.0,
+  "transport_success_rate": 20.0,
+  "mean_steps": 60.0,
+  "mean_peak_tactile_force": 8.80429458618164,
+  "category_breakdown": {
+    "composite": {
+      "total": 2,
+      "grasp_rate": 50.0,
+      "transport_rate": 0.0
+    },
+    "primitive": {
+      "total": 3,
+      "grasp_rate": 33.33333333333333,
+      "transport_rate": 33.33333333333333
+    }
+  },
+  "episode_details": [
+    {
+      "episode_idx": 1,
+      "category": "composite",
+      "target_name": "target_item",
+      "grasped": false,
+      "transported": false,
+      "steps_executed": 60,
+      "duration_sec": 6.6814045906066895,
+      "peak_tactile_force": 44.0214729309082,
+      "mean_tactile_force": 2.0843333477775254,
+      "init_pos": [
+        0.2625138735780764,
+        0.07128026820552918,
+        0.05986715317297098
+      ],
+      "final_pos": [
+        0.22236259590352303,
+        -0.006879857374486985,
+        0.04779908358121064
+      ],
+      "video_path": "evaluation/colab_videos/eval_ep001_composite_fail.mp4"
+    },
+    {
+      "episode_idx": 2,
+      "category": "composite",
+      "target_name": "target_item",
+      "grasped": true,
+      "transported": false,
+      "steps_executed": 60,
+      "duration_sec": 6.0363311767578125,
+      "peak_tactile_force": 0.0,
+      "mean_tactile_force": 0.0,
+      "init_pos": [
+        0.2476100455799488,
+        0.020475800727016685,
+        0.07144456130879075
+      ],
+      "final_pos": [
+        -0.02534592615751772,
+        0.005802315914204226,
+        0.004113066118114854
+      ],
+      "video_path": "evaluation/colab_videos/eval_ep002_composite_grasped.mp4"
+    },
+    {
+      "episode_idx": 3,
+      "category": "primitive",
+      "target_name": "target_item",
+      "grasped": true,
+      "transported": true,
+      "steps_executed": 60,
+      "duration_sec": 5.7801408767700195,
+      "peak_tactile_force": 0.0,
+      "mean_tactile_force": 0.0,
+      "init_pos": [
+        0.19419237377457105,
+        -0.14050848913049238,
+        0.06876582258386112
+      ],
+      "final_pos": [
+        -0.05925835944865671,
+        -0.03186707644697341,
+        0.18730368984165116
+      ],
+      "video_path": "evaluation/colab_videos/eval_ep003_primitive_success.mp4"
+    },
+    {
+      "episode_idx": 4,
+      "category": "primitive",
+      "target_name": "target_item",
+      "grasped": false,
+      "transported": false,
+      "steps_executed": 60,
+      "duration_sec": 5.6694769859313965,
+      "peak_tactile_force": 0.0,
+      "mean_tactile_force": 0.0,
+      "init_pos": [
+        0.2721,
+        0.1334,
+        0.029438164135681073
+      ],
+      "final_pos": [
+        0.2721,
+        0.1334,
+        0.029469817381793283
+      ],
+      "video_path": "evaluation/colab_videos/eval_ep004_primitive_fail.mp4"
+    },
+    {
+      "episode_idx": 5,
+      "category": "primitive",
+      "target_name": "target_item",
+      "grasped": false,
+      "transported": false,
+      "steps_executed": 60,
+      "duration_sec": 5.709717750549316,
+      "peak_tactile_force": 0.0,
+      "mean_tactile_force": 0.0,
+      "init_pos": [
+        0.20810002695927968,
+        -0.06779976705404066,
+        0.031166602377831105
+      ],
+      "final_pos": [
+        0.26397440563136954,
+        -0.08493875793613333,
+        0.022938798431985364
+      ],
+      "video_path": "evaluation/colab_videos/eval_ep005_primitive_fail.mp4"
+    }
+  ]
+}
