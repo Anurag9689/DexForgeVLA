@@ -1,0 +1,7484 @@
+{
+  "objects": [
+    "dumbbell",
+    "pen",
+    "mug",
+    "bottle",
+    "t_tool",
+    "box_small",
+    "box_medium",
+    "box_flat",
+    "cylinder_slender",
+    "cylinder_can",
+    "cylinder_disk",
+    "sphere_small",
+    "sphere_medium",
+    "sphere_large",
+    "capsule",
+    "soda_can",
+    "chips_packet"
+  ],
+  "skills": [
+    "pick",
+    "place",
+    "push"
+  ],
+  "generations": 220,
+  "pop_size": 768,
+  "chunk_worlds": 64,
+  "n_groups": 12,
+  "best_generation": 30,
+  "promoted_over_init": true,
+  "baseline_open_loop": {
+    "n": 136,
+    "pass_rate": 0.7573529411764706,
+    "mean_fitness": 7.504821597961435,
+    "fake_lifts": 2,
+    "nan_trials": 0,
+    "mean_lift_cm": 13.443267000291277,
+    "mean_opp_deg": 127.86675882690093,
+    "per_object": {
+      "dumbbell": {
+        "n": 8,
+        "pass_rate": 0.25,
+        "mean_fitness": 3.827993169426918,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.714993692934513
+      },
+      "pen": {
+        "n": 8,
+        "pass_rate": 0.625,
+        "mean_fitness": 5.573889154708013,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.257976243272424
+      },
+      "mug": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 8.638822674751282,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.554690733551979
+      },
+      "bottle": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 6.287323892116547,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.593786001205444
+      },
+      "t_tool": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 7.270098507404327,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.407287538051605
+      },
+      "box_small": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 7.641515821218491,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.881836414337158
+      },
+      "box_medium": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 7.19576495885849,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 11.749577708542347
+      },
+      "box_flat": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 6.978193612652831,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.878071395680308
+      },
+      "cylinder_slender": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 7.344112902879715,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.503890603780746
+      },
+      "cylinder_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.666367650032043,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.857215598225594
+      },
+      "cylinder_disk": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.966521739959717,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.992554649710655
+      },
+      "sphere_small": {
+        "n": 8,
+        "pass_rate": 0.625,
+        "mean_fitness": 7.152179971337318,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 13.28065050765872
+      },
+      "sphere_medium": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.50004506111145,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.692511200904846
+      },
+      "sphere_large": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.430413007736206,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.29369780421257
+      },
+      "capsule": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 6.564961403608322,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.029062867164612
+      },
+      "soda_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 8.584382593631744,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.202369749546051
+      },
+      "chips_packet": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 5.95938104391098,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 9.645366296172142
+      }
+    },
+    "per_skill": {
+      "pick": {
+        "n": 68,
+        "pass_rate": 0.8235294117647058,
+        "mean_fitness": 8.6948372272035,
+        "fake_lifts": 2,
+        "nan_trials": 0
+      },
+      "place": {
+        "n": 34,
+        "pass_rate": 0.6470588235294118,
+        "mean_fitness": 6.77218539574567,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      },
+      "push": {
+        "n": 34,
+        "pass_rate": 0.7352941176470589,
+        "mean_fitness": 5.85742654169307,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      }
+    }
+  },
+  "gen0_initial": {
+    "n": 136,
+    "pass_rate": 0.7205882352941176,
+    "mean_fitness": 7.689996871330282,
+    "fake_lifts": 6,
+    "nan_trials": 0,
+    "mean_lift_cm": 13.861163360450197,
+    "mean_opp_deg": 137.84914166173513,
+    "per_object": {
+      "dumbbell": {
+        "n": 8,
+        "pass_rate": 0.25,
+        "mean_fitness": 5.008300095796585,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 6.903215032070875
+      },
+      "pen": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 4.148902719840407,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.440014975145459
+      },
+      "mug": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 8.460156083106995,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.896035358309746
+      },
+      "bottle": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 6.126268237829208,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.662386104464531
+      },
+      "t_tool": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 6.481576025485992,
+        "fake_lifts": 2,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.44263830780983
+      },
+      "box_small": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 8.562469124794006,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.814539045095444
+      },
+      "box_medium": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 7.870024710893631,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 12.15412225574255
+      },
+      "box_flat": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 8.527715981006622,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 11.862871423363686
+      },
+      "cylinder_slender": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 6.942243754863739,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.516689211130142
+      },
+      "cylinder_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.626077234745026,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.027020663022995
+      },
+      "cylinder_disk": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 9.90840232372284,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.19795598089695
+      },
+      "sphere_small": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 8.738836586475372,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 17.914757877588272
+      },
+      "sphere_medium": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.979149580001831,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.699127689003944
+      },
+      "sphere_large": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.84015691280365,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.289599984884262
+      },
+      "capsule": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 6.071507856249809,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.948911011219025
+      },
+      "soda_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 8.716821193695068,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.24010694026947
+      },
+      "chips_packet": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 5.721338391304016,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.62978526763618
+      }
+    },
+    "per_skill": {
+      "pick": {
+        "n": 68,
+        "pass_rate": 0.7941176470588235,
+        "mean_fitness": 9.155553464284715,
+        "fake_lifts": 6,
+        "nan_trials": 0
+      },
+      "place": {
+        "n": 34,
+        "pass_rate": 0.6176470588235294,
+        "mean_fitness": 6.867979200447307,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      },
+      "push": {
+        "n": 34,
+        "pass_rate": 0.6764705882352942,
+        "mean_fitness": 5.580901356304393,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      }
+    }
+  },
+  "best_evolved": {
+    "n": 136,
+    "pass_rate": 0.7720588235294118,
+    "mean_fitness": 8.000819096916958,
+    "fake_lifts": 2,
+    "nan_trials": 0,
+    "mean_lift_cm": 14.470663743422312,
+    "mean_opp_deg": 138.81763053729253,
+    "per_object": {
+      "dumbbell": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 5.618040293455124,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 5.9801943600177765
+      },
+      "pen": {
+        "n": 8,
+        "pass_rate": 0.625,
+        "mean_fitness": 5.374594290275127,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 7.414164859801531
+      },
+      "mug": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 8.939774632453918,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.805894136428833
+      },
+      "bottle": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 6.096593618392944,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.706170186400414
+      },
+      "t_tool": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 6.112056374549866,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.387179166078568
+      },
+      "box_small": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 8.56194543838501,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.301771253347397
+      },
+      "box_medium": {
+        "n": 8,
+        "pass_rate": 0.875,
+        "mean_fitness": 7.421670496463776,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 12.232658639550209
+      },
+      "box_flat": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.645435452461243,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.895095467567444
+      },
+      "cylinder_slender": {
+        "n": 8,
+        "pass_rate": 0.5,
+        "mean_fitness": 7.456143528223038,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.452430188655853
+      },
+      "cylinder_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.77972686290741,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.956488624215126
+      },
+      "cylinder_disk": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 10.372318983078003,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.12403467297554
+      },
+      "sphere_small": {
+        "n": 8,
+        "pass_rate": 0.75,
+        "mean_fitness": 8.605571389198303,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 17.979134619235992
+      },
+      "sphere_medium": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.873067438602448,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.616355836391449
+      },
+      "sphere_large": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 9.81575357913971,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 16.254091262817383
+      },
+      "capsule": {
+        "n": 8,
+        "pass_rate": 0.375,
+        "mean_fitness": 5.525160521268845,
+        "fake_lifts": 1,
+        "nan_trials": 0,
+        "mean_lift_cm": 15.904974937438965
+      },
+      "soda_can": {
+        "n": 8,
+        "pass_rate": 1.0,
+        "mean_fitness": 8.659251928329468,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.230533689260483
+      },
+      "chips_packet": {
+        "n": 8,
+        "pass_rate": 0.625,
+        "mean_fitness": 8.156819820404053,
+        "fake_lifts": 0,
+        "nan_trials": 0,
+        "mean_lift_cm": 14.76011173799634
+      }
+    },
+    "per_skill": {
+      "pick": {
+        "n": 68,
+        "pass_rate": 0.8676470588235294,
+        "mean_fitness": 9.651427232660353,
+        "fake_lifts": 2,
+        "nan_trials": 0
+      },
+      "place": {
+        "n": 34,
+        "pass_rate": 0.6764705882352942,
+        "mean_fitness": 7.008579590741326,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      },
+      "push": {
+        "n": 34,
+        "pass_rate": 0.6764705882352942,
+        "mean_fitness": 5.691842331605799,
+        "fake_lifts": 0,
+        "nan_trials": 0
+      }
+    }
+  },
+  "history": [
+    {
+      "gen": 1,
+      "train_fitness": 6.255,
+      "train_pass_rate": 0.6706,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.84375,
+          "mean_fitness": 6.339784145355225,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5625,
+          "mean_fitness": 5.756360054016113,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.67578125,
+          "mean_fitness": 6.814742565155029,
+          "fake_lifts": 4
+        }
+      },
+      "sigma": 0.02,
+      "lr": 0.0003,
+      "dt_s": 17.859
+    },
+    {
+      "gen": 2,
+      "train_fitness": 5.5457,
+      "train_pass_rate": 0.4714,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.23749999701976776,
+          "mean_fitness": 3.751108169555664,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.625,
+          "mean_fitness": 6.775755405426025,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 6.896745681762695,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.02,
+      "lr": 0.0003,
+      "dt_s": 14.764
+    },
+    {
+      "gen": 3,
+      "train_fitness": 6.3304,
+      "train_pass_rate": 0.5456,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.3125,
+          "mean_fitness": 3.393651247024536,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.51171875,
+          "mean_fitness": 6.362742900848389,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9791666865348816,
+          "mean_fitness": 11.181722640991211,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.02,
+      "lr": 0.0003,
+      "dt_s": 16.68
+    },
+    {
+      "gen": 4,
+      "train_fitness": 5.7099,
+      "train_pass_rate": 0.444,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.2421875,
+          "mean_fitness": 2.7958757877349854,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.3046875,
+          "mean_fitness": 5.914262771606445,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.78515625,
+          "mean_fitness": 8.419562339782715,
+          "fake_lifts": 10
+        }
+      },
+      "sigma": 0.01999,
+      "lr": 0.0003,
+      "dt_s": 17.254
+    },
+    {
+      "gen": 5,
+      "train_fitness": 8.6137,
+      "train_pass_rate": 0.8516,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9947916865348816,
+          "mean_fitness": 9.335074424743652,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.59765625,
+          "mean_fitness": 5.841569900512695,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.96875,
+          "mean_fitness": 10.398544311523438,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01999,
+      "lr": 0.0003,
+      "dt_s": 17.217
+    },
+    {
+      "gen": 6,
+      "train_fitness": 7.6117,
+      "train_pass_rate": 0.7031,
+      "train_fake_lifts": 77,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.69921875,
+          "mean_fitness": 7.240827560424805,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7276785969734192,
+          "mean_fitness": 8.394049644470215,
+          "fake_lifts": 77
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.546875,
+          "mean_fitness": 3.618760108947754,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01998,
+      "lr": 0.0003,
+      "dt_s": 15.863
+    },
+    {
+      "gen": 7,
+      "train_fitness": 7.9832,
+      "train_pass_rate": 0.8333,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.98046875,
+          "mean_fitness": 7.420131206512451,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.753125011920929,
+          "mean_fitness": 7.9275970458984375,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.7708333730697632,
+          "mean_fitness": 8.82657241821289,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01998,
+      "lr": 0.0003,
+      "dt_s": 17.169
+    },
+    {
+      "gen": 8,
+      "train_fitness": 6.6535,
+      "train_pass_rate": 0.6068,
+      "train_fake_lifts": 11,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.784375011920929,
+          "mean_fitness": 8.354219436645508,
+          "fake_lifts": 11
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.2916666865348816,
+          "mean_fitness": 3.8511714935302734,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.62109375,
+          "mean_fitness": 6.629265308380127,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01997,
+      "lr": 0.000299,
+      "dt_s": 16.675
+    },
+    {
+      "gen": 9,
+      "train_fitness": 7.729,
+      "train_pass_rate": 0.681,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.9241071939468384,
+          "mean_fitness": 9.623346328735352,
+          "fake_lifts": 9
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.53125,
+          "mean_fitness": 6.123589992523193,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.0546875,
+          "mean_fitness": 3.507108211517334,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01996,
+      "lr": 0.000299,
+      "dt_s": 17.923
+    },
+    {
+      "gen": 10,
+      "train_fitness": 5.4567,
+      "train_pass_rate": 0.4258,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 448,
+          "pass_rate": 0.2723214328289032,
+          "mean_fitness": 3.9682695865631104,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.140625,
+          "mean_fitness": 2.283076763153076,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9739583730697632,
+          "mean_fitness": 11.045461654663086,
+          "fake_lifts": 2
+        }
+      },
+      "sigma": 0.01995,
+      "lr": 0.000299,
+      "dt_s": 16.938,
+      "val_pass_rate": 0.7426,
+      "val_mean_fitness": 7.8267,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8382352941176471,
+          "mean_fitness": 9.372933982131894,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.9476839794832115,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.613387454958523,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 11,
+      "train_fitness": 6.5493,
+      "train_pass_rate": 0.6198,
+      "train_fake_lifts": 24,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.46875,
+          "mean_fitness": 6.004186153411865,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.328125,
+          "mean_fitness": 2.9862308502197266,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.887499988079071,
+          "mean_fitness": 8.519583702087402,
+          "fake_lifts": 24
+        }
+      },
+      "sigma": 0.01994,
+      "lr": 0.000299,
+      "dt_s": 16.657
+    },
+    {
+      "gen": 12,
+      "train_fitness": 6.515,
+      "train_pass_rate": 0.5911,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.52734375,
+          "mean_fitness": 6.046562671661377,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 3.8865418434143066,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.6640625,
+          "mean_fitness": 7.703390121459961,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01993,
+      "lr": 0.000299,
+      "dt_s": 16.255
+    },
+    {
+      "gen": 13,
+      "train_fitness": 6.9698,
+      "train_pass_rate": 0.6667,
+      "train_fake_lifts": 13,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.6536458730697632,
+          "mean_fitness": 7.287003993988037,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.815625011920929,
+          "mean_fitness": 7.790069580078125,
+          "fake_lifts": 13
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 0.9649196863174438,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01991,
+      "lr": 0.000298,
+      "dt_s": 17.972
+    },
+    {
+      "gen": 14,
+      "train_fitness": 6.4471,
+      "train_pass_rate": 0.651,
+      "train_fake_lifts": 43,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.59375,
+          "mean_fitness": 7.014892578125,
+          "fake_lifts": 43
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.737500011920929,
+          "mean_fitness": 7.084095001220703,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.578125,
+          "mean_fitness": 3.434934616088867,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0199,
+      "lr": 0.000298,
+      "dt_s": 17.148
+    },
+    {
+      "gen": 15,
+      "train_fitness": 7.5484,
+      "train_pass_rate": 0.7643,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8958333730697632,
+          "mean_fitness": 10.008211135864258,
+          "fake_lifts": 1
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.51953125,
+          "mean_fitness": 4.246966361999512,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.859375,
+          "mean_fitness": 6.77203369140625,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01988,
+      "lr": 0.000298,
+      "dt_s": 14.985
+    },
+    {
+      "gen": 16,
+      "train_fitness": 7.1058,
+      "train_pass_rate": 0.724,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6223958730697632,
+          "mean_fitness": 5.378110408782959,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.73828125,
+          "mean_fitness": 7.5233964920043945,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 11.453534126281738,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01986,
+      "lr": 0.000297,
+      "dt_s": 16.775
+    },
+    {
+      "gen": 17,
+      "train_fitness": 6.1776,
+      "train_pass_rate": 0.5846,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7008928656578064,
+          "mean_fitness": 7.21027946472168,
+          "fake_lifts": 6
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.4375,
+          "mean_fitness": 5.860091209411621,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4114583432674408,
+          "mean_fitness": 3.9796359539031982,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01984,
+      "lr": 0.000297,
+      "dt_s": 15.292
+    },
+    {
+      "gen": 18,
+      "train_fitness": 7.3878,
+      "train_pass_rate": 0.6419,
+      "train_fake_lifts": 16,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.8656250238418579,
+          "mean_fitness": 8.927839279174805,
+          "fake_lifts": 16
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.2750000059604645,
+          "mean_fitness": 5.523402690887451,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.198619842529297,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01982,
+      "lr": 0.000296,
+      "dt_s": 17.414
+    },
+    {
+      "gen": 19,
+      "train_fitness": 7.0376,
+      "train_pass_rate": 0.6732,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8645833730697632,
+          "mean_fitness": 8.941198348999023,
+          "fake_lifts": 10
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 4.847225189208984,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6302083730697632,
+          "mean_fitness": 5.420655727386475,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0198,
+      "lr": 0.000296,
+      "dt_s": 16.278
+    },
+    {
+      "gen": 20,
+      "train_fitness": 6.8422,
+      "train_pass_rate": 0.5951,
+      "train_fake_lifts": 35,
+      "per_skill_train": {
+        "place": {
+          "n": 128,
+          "pass_rate": 0.453125,
+          "mean_fitness": 6.560999870300293,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.8187500238418579,
+          "mean_fitness": 9.530219078063965,
+          "fake_lifts": 35
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.4281249940395355,
+          "mean_fitness": 4.266685485839844,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01978,
+      "lr": 0.000296,
+      "dt_s": 15.58,
+      "val_pass_rate": 0.7279,
+      "val_mean_fitness": 7.6054,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8235294117647058,
+          "mean_fitness": 9.18774520956418,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.95310250450583,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 5.093002957456252,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 21,
+      "train_fitness": 5.5802,
+      "train_pass_rate": 0.5052,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.546875,
+          "mean_fitness": 5.8262176513671875,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.1822916716337204,
+          "mean_fitness": 2.9381823539733887,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.6953125,
+          "mean_fitness": 7.254130840301514,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01975,
+      "lr": 0.000295,
+      "dt_s": 16.17
+    },
+    {
+      "gen": 22,
+      "train_fitness": 8.1433,
+      "train_pass_rate": 0.7305,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "pick": {
+          "n": 512,
+          "pass_rate": 0.8359375,
+          "mean_fitness": 9.316919326782227,
+          "fake_lifts": 12
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.484375,
+          "mean_fitness": 5.788669586181641,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5546875,
+          "mean_fitness": 5.803321838378906,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01973,
+      "lr": 0.000295,
+      "dt_s": 18.149
+    },
+    {
+      "gen": 23,
+      "train_fitness": 6.6559,
+      "train_pass_rate": 0.7669,
+      "train_fake_lifts": 18,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.8177083730697632,
+          "mean_fitness": 7.789552211761475,
+          "fake_lifts": 18
+        },
+        "push": {
+          "n": 448,
+          "pass_rate": 0.8214285969734192,
+          "mean_fitness": 6.46951150894165,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 5.607796669006348,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0197,
+      "lr": 0.000294,
+      "dt_s": 14.324
+    },
+    {
+      "gen": 24,
+      "train_fitness": 6.7491,
+      "train_pass_rate": 0.6732,
+      "train_fake_lifts": 41,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.7083333730697632,
+          "mean_fitness": 6.067758083343506,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.5234375,
+          "mean_fitness": 4.4043169021606445,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.7718750238418579,
+          "mean_fitness": 9.033780097961426,
+          "fake_lifts": 41
+        }
+      },
+      "sigma": 0.01968,
+      "lr": 0.000294,
+      "dt_s": 15.834
+    },
+    {
+      "gen": 25,
+      "train_fitness": 7.5292,
+      "train_pass_rate": 0.6849,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.3828125,
+          "mean_fitness": 4.608359336853027,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8333333730697632,
+          "mean_fitness": 9.473176956176758,
+          "fake_lifts": 9
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.84375,
+          "mean_fitness": 7.538782119750977,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01965,
+      "lr": 0.000293,
+      "dt_s": 15.768
+    },
+    {
+      "gen": 26,
+      "train_fitness": 6.7379,
+      "train_pass_rate": 0.6927,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 6.449197769165039,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7265625,
+          "mean_fitness": 6.41956090927124,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.73828125,
+          "mean_fitness": 7.359835624694824,
+          "fake_lifts": 2
+        }
+      },
+      "sigma": 0.01962,
+      "lr": 0.000292,
+      "dt_s": 18.102
+    },
+    {
+      "gen": 27,
+      "train_fitness": 5.8189,
+      "train_pass_rate": 0.4245,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9322916865348816,
+          "mean_fitness": 10.64750862121582,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 5.570377349853516,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.2161458432674408,
+          "mean_fitness": 3.5289463996887207,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01959,
+      "lr": 0.000292,
+      "dt_s": 14.779
+    },
+    {
+      "gen": 28,
+      "train_fitness": 6.3864,
+      "train_pass_rate": 0.5443,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.328125,
+          "mean_fitness": 4.522571563720703,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 6.754678726196289,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.5911458730697632,
+          "mean_fitness": 7.134099006652832,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01956,
+      "lr": 0.000291,
+      "dt_s": 16.349
+    },
+    {
+      "gen": 29,
+      "train_fitness": 6.2767,
+      "train_pass_rate": 0.599,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6354166865348816,
+          "mean_fitness": 4.943725109100342,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 448,
+          "pass_rate": 0.470982164144516,
+          "mean_fitness": 5.645552158355713,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 10.484893798828125,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01952,
+      "lr": 0.00029,
+      "dt_s": 17.812
+    },
+    {
+      "gen": 30,
+      "train_fitness": 5.886,
+      "train_pass_rate": 0.5247,
+      "train_fake_lifts": 44,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.4296875,
+          "mean_fitness": 4.630939483642578,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.7630208730697632,
+          "mean_fitness": 7.662589073181152,
+          "fake_lifts": 44
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.0,
+          "mean_fitness": 3.0663321018218994,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01949,
+      "lr": 0.00029,
+      "dt_s": 15.796,
+      "val_pass_rate": 0.7721,
+      "val_mean_fitness": 8.0008,
+      "val_fake_lifts": 2,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8676470588235294,
+          "mean_fitness": 9.651427232660353,
+          "fake_lifts": 2,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.008579590741326,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.691842331605799,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 31,
+      "train_fitness": 7.999,
+      "train_pass_rate": 0.8138,
+      "train_fake_lifts": 25,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.8683035969734192,
+          "mean_fitness": 8.682408332824707,
+          "fake_lifts": 25
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.375,
+          "mean_fitness": 4.368006706237793,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9791666865348816,
+          "mean_fitness": 8.825054168701172,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01945,
+      "lr": 0.000289,
+      "dt_s": 17.18
+    },
+    {
+      "gen": 32,
+      "train_fitness": 5.9327,
+      "train_pass_rate": 0.6393,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.546875,
+          "mean_fitness": 5.4517436027526855,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.6781250238418579,
+          "mean_fitness": 5.327645778656006,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 11.843192100524902,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01942,
+      "lr": 0.000288,
+      "dt_s": 16.048
+    },
+    {
+      "gen": 33,
+      "train_fitness": 6.698,
+      "train_pass_rate": 0.6393,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.71484375,
+          "mean_fitness": 8.122234344482422,
+          "fake_lifts": 4
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3958333432674408,
+          "mean_fitness": 3.565866470336914,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7250000238418579,
+          "mean_fitness": 7.437913417816162,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01938,
+      "lr": 0.000288,
+      "dt_s": 17.059
+    },
+    {
+      "gen": 34,
+      "train_fitness": 5.307,
+      "train_pass_rate": 0.4206,
+      "train_fake_lifts": 63,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.28125,
+          "mean_fitness": 4.377171039581299,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.609375,
+          "mean_fitness": 6.966782569885254,
+          "fake_lifts": 63
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4010416865348816,
+          "mean_fitness": 4.643543243408203,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01934,
+      "lr": 0.000287,
+      "dt_s": 18.072
+    },
+    {
+      "gen": 35,
+      "train_fitness": 7.4067,
+      "train_pass_rate": 0.7604,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.7578125,
+          "mean_fitness": 7.435441017150879,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.737500011920929,
+          "mean_fitness": 6.297492980957031,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.8020833730697632,
+          "mean_fitness": 9.216937065124512,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.0193,
+      "lr": 0.000286,
+      "dt_s": 16.382
+    },
+    {
+      "gen": 36,
+      "train_fitness": 7.0553,
+      "train_pass_rate": 0.7201,
+      "train_fake_lifts": 8,
+      "per_skill_train": {
+        "place": {
+          "n": 448,
+          "pass_rate": 0.8370535969734192,
+          "mean_fitness": 7.248544216156006,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9296875,
+          "mean_fitness": 10.51742935180664,
+          "fake_lifts": 8
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3072916865348816,
+          "mean_fitness": 4.296502113342285,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01926,
+      "lr": 0.000285,
+      "dt_s": 18.673
+    },
+    {
+      "gen": 37,
+      "train_fitness": 6.6367,
+      "train_pass_rate": 0.6523,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.5718750357627869,
+          "mean_fitness": 4.7932868003845215,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.59375,
+          "mean_fitness": 6.580456733703613,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 11.385995864868164,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01922,
+      "lr": 0.000284,
+      "dt_s": 14.37
+    },
+    {
+      "gen": 38,
+      "train_fitness": 6.8808,
+      "train_pass_rate": 0.6654,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.51953125,
+          "mean_fitness": 4.187530994415283,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.6875,
+          "mean_fitness": 7.303189754486084,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.890625,
+          "mean_fitness": 11.000019073486328,
+          "fake_lifts": 4
+        }
+      },
+      "sigma": 0.01917,
+      "lr": 0.000283,
+      "dt_s": 16.923
+    },
+    {
+      "gen": 39,
+      "train_fitness": 7.3419,
+      "train_pass_rate": 0.7214,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.796875,
+          "mean_fitness": 8.694161415100098,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 5.694750785827637,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.91796875,
+          "mean_fitness": 6.88702392578125,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01913,
+      "lr": 0.000283,
+      "dt_s": 16.063
+    },
+    {
+      "gen": 40,
+      "train_fitness": 7.2126,
+      "train_pass_rate": 0.7188,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.984375,
+          "mean_fitness": 8.596490859985352,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6354166865348816,
+          "mean_fitness": 6.653510093688965,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.6276041865348816,
+          "mean_fitness": 6.800118923187256,
+          "fake_lifts": 9
+        }
+      },
+      "sigma": 0.01909,
+      "lr": 0.000282,
+      "dt_s": 16.209,
+      "val_pass_rate": 0.7426,
+      "val_mean_fitness": 7.8044,
+      "val_fake_lifts": 2,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8529411764705882,
+          "mean_fitness": 9.537898529923575,
+          "fake_lifts": 2,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 6.753021976527045,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.388742804527283,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 41,
+      "train_fitness": 6.2654,
+      "train_pass_rate": 0.5547,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 576,
+          "pass_rate": 0.5121527910232544,
+          "mean_fitness": 6.222192764282227,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5234375,
+          "mean_fitness": 4.110536575317383,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 10.964407920837402,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01904,
+      "lr": 0.000281,
+      "dt_s": 18.227
+    },
+    {
+      "gen": 42,
+      "train_fitness": 6.877,
+      "train_pass_rate": 0.6094,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.98828125,
+          "mean_fitness": 10.27618408203125,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.46484375,
+          "mean_fitness": 5.856524467468262,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.375,
+          "mean_fitness": 4.498223304748535,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01899,
+      "lr": 0.00028,
+      "dt_s": 16.689
+    },
+    {
+      "gen": 43,
+      "train_fitness": 5.7903,
+      "train_pass_rate": 0.5495,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.7265625,
+          "mean_fitness": 8.00153923034668,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5078125,
+          "mean_fitness": 4.823793888092041,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.4453125,
+          "mean_fitness": 4.638401985168457,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01894,
+      "lr": 0.000279,
+      "dt_s": 14.872
+    },
+    {
+      "gen": 44,
+      "train_fitness": 6.8485,
+      "train_pass_rate": 0.625,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4010416865348816,
+          "mean_fitness": 4.508809566497803,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.784375011920929,
+          "mean_fitness": 8.892570495605469,
+          "fake_lifts": 5
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.59375,
+          "mean_fitness": 6.048280715942383,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01889,
+      "lr": 0.000278,
+      "dt_s": 16.575
+    },
+    {
+      "gen": 45,
+      "train_fitness": 6.1615,
+      "train_pass_rate": 0.5742,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.625,
+          "mean_fitness": 7.233281135559082,
+          "fake_lifts": 4
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.70703125,
+          "mean_fitness": 6.868368148803711,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3125,
+          "mean_fitness": 3.432619571685791,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01884,
+      "lr": 0.000277,
+      "dt_s": 16.17
+    },
+    {
+      "gen": 46,
+      "train_fitness": 6.9998,
+      "train_pass_rate": 0.6029,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 7.591948509216309,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 512,
+          "pass_rate": 0.533203125,
+          "mean_fitness": 6.657297134399414,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.984375,
+          "mean_fitness": 7.963061332702637,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01879,
+      "lr": 0.000276,
+      "dt_s": 18.882
+    },
+    {
+      "gen": 47,
+      "train_fitness": 7.2251,
+      "train_pass_rate": 0.7096,
+      "train_fake_lifts": 22,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.796875,
+          "mean_fitness": 8.569955825805664,
+          "fake_lifts": 22
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.41796875,
+          "mean_fitness": 4.6298651695251465,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.953125,
+          "mean_fitness": 8.443818092346191,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01874,
+      "lr": 0.000275,
+      "dt_s": 16.386
+    },
+    {
+      "gen": 48,
+      "train_fitness": 6.8718,
+      "train_pass_rate": 0.7266,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 7.266873359680176,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.453125,
+          "mean_fitness": 4.252195835113525,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 9.706252098083496,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.01869,
+      "lr": 0.000274,
+      "dt_s": 16.888
+    },
+    {
+      "gen": 49,
+      "train_fitness": 6.4198,
+      "train_pass_rate": 0.6849,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.703125,
+          "mean_fitness": 5.9567060470581055,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.6000000238418579,
+          "mean_fitness": 6.58740234375,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.360790252685547,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01863,
+      "lr": 0.000273,
+      "dt_s": 15.209
+    },
+    {
+      "gen": 50,
+      "train_fitness": 6.0918,
+      "train_pass_rate": 0.6862,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.83984375,
+          "mean_fitness": 7.549877643585205,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 448,
+          "pass_rate": 0.5602678656578064,
+          "mean_fitness": 5.110922813415527,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.953125,
+          "mean_fitness": 7.125866413116455,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.01858,
+      "lr": 0.000272,
+      "dt_s": 16.637,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.9397,
+      "val_fake_lifts": 3,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8676470588235294,
+          "mean_fitness": 9.6438934484168,
+          "fake_lifts": 3,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 6.820988802348866,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.650053690461552,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 51,
+      "train_fitness": 5.8428,
+      "train_pass_rate": 0.5156,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "place": {
+          "n": 128,
+          "pass_rate": 0.0,
+          "mean_fitness": 2.2082276344299316,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.5959821939468384,
+          "mean_fitness": 6.399328231811523,
+          "fake_lifts": 12
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.671875,
+          "mean_fitness": 6.96726131439209,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01852,
+      "lr": 0.00027,
+      "dt_s": 16.026
+    },
+    {
+      "gen": 52,
+      "train_fitness": 6.0954,
+      "train_pass_rate": 0.5573,
+      "train_fake_lifts": 19,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.3968749940395355,
+          "mean_fitness": 5.223934173583984,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9140625,
+          "mean_fitness": 9.13911247253418,
+          "fake_lifts": 19
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.574999988079071,
+          "mean_fitness": 5.749274253845215,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01846,
+      "lr": 0.000269,
+      "dt_s": 15.888
+    },
+    {
+      "gen": 53,
+      "train_fitness": 6.1119,
+      "train_pass_rate": 0.6107,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 448,
+          "pass_rate": 0.5267857313156128,
+          "mean_fitness": 5.279665946960449,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.796875,
+          "mean_fitness": 6.2850799560546875,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.7109375,
+          "mean_fitness": 7.524948596954346,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01841,
+      "lr": 0.000268,
+      "dt_s": 16.163
+    },
+    {
+      "gen": 54,
+      "train_fitness": 6.4976,
+      "train_pass_rate": 0.6146,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.45703125,
+          "mean_fitness": 6.15521240234375,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.640625,
+          "mean_fitness": 5.804348945617676,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.8515625,
+          "mean_fitness": 9.262004852294922,
+          "fake_lifts": 7
+        }
+      },
+      "sigma": 0.01835,
+      "lr": 0.000267,
+      "dt_s": 15.772
+    },
+    {
+      "gen": 55,
+      "train_fitness": 7.6209,
+      "train_pass_rate": 0.7526,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.5,
+          "mean_fitness": 6.727381706237793,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.859375,
+          "mean_fitness": 9.241833686828613,
+          "fake_lifts": 7
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9114583730697632,
+          "mean_fitness": 6.1108927726745605,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01829,
+      "lr": 0.000266,
+      "dt_s": 16.75
+    },
+    {
+      "gen": 56,
+      "train_fitness": 7.8006,
+      "train_pass_rate": 0.7018,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.9196429252624512,
+          "mean_fitness": 10.635814666748047,
+          "fake_lifts": 4
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 2.965132474899292,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.4921875,
+          "mean_fitness": 5.130840301513672,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01823,
+      "lr": 0.000265,
+      "dt_s": 15.925
+    },
+    {
+      "gen": 57,
+      "train_fitness": 5.883,
+      "train_pass_rate": 0.5729,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6875,
+          "mean_fitness": 8.097993850708008,
+          "fake_lifts": 3
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.9453125,
+          "mean_fitness": 6.2929158210754395,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.20624999701976776,
+          "mean_fitness": 4.225966930389404,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01817,
+      "lr": 0.000263,
+      "dt_s": 15.893
+    },
+    {
+      "gen": 58,
+      "train_fitness": 6.8106,
+      "train_pass_rate": 0.763,
+      "train_fake_lifts": 19,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.78125,
+          "mean_fitness": 6.135535717010498,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.6875,
+          "mean_fitness": 6.956669807434082,
+          "fake_lifts": 19
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.953125,
+          "mean_fitness": 7.7227630615234375,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0181,
+      "lr": 0.000262,
+      "dt_s": 14.768
+    },
+    {
+      "gen": 59,
+      "train_fitness": 6.9724,
+      "train_pass_rate": 0.6719,
+      "train_fake_lifts": 37,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.7890625,
+          "mean_fitness": 8.997146606445312,
+          "fake_lifts": 37
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 6.529502868652344,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3229166865348816,
+          "mean_fitness": 5.011014461517334,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01804,
+      "lr": 0.000261,
+      "dt_s": 16.93
+    },
+    {
+      "gen": 60,
+      "train_fitness": 6.1013,
+      "train_pass_rate": 0.6745,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.668749988079071,
+          "mean_fitness": 6.695535182952881,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.5885416865348816,
+          "mean_fitness": 5.95682430267334,
+          "fake_lifts": 10
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.74609375,
+          "mean_fitness": 5.466991424560547,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01798,
+      "lr": 0.00026,
+      "dt_s": 15.278,
+      "val_pass_rate": 0.7426,
+      "val_mean_fitness": 7.8703,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8529411764705882,
+          "mean_fitness": 9.633287345661836,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 6.806426686399123,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.408211315379424,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 61,
+      "train_fitness": 5.8783,
+      "train_pass_rate": 0.5625,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.4296875,
+          "mean_fitness": 6.222282409667969,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.6875,
+          "mean_fitness": 4.550281047821045,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.7109375,
+          "mean_fitness": 7.502260208129883,
+          "fake_lifts": 9
+        }
+      },
+      "sigma": 0.01791,
+      "lr": 0.000258,
+      "dt_s": 17.299
+    },
+    {
+      "gen": 62,
+      "train_fitness": 5.7834,
+      "train_pass_rate": 0.5378,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.49609375,
+          "mean_fitness": 6.514469146728516,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.5885416865348816,
+          "mean_fitness": 6.506436347961426,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.5406250357627869,
+          "mean_fitness": 4.764676094055176,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01785,
+      "lr": 0.000257,
+      "dt_s": 16.167
+    },
+    {
+      "gen": 63,
+      "train_fitness": 7.3837,
+      "train_pass_rate": 0.7656,
+      "train_fake_lifts": 41,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.9296875,
+          "mean_fitness": 6.968108654022217,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.82421875,
+          "mean_fitness": 9.220772743225098,
+          "fake_lifts": 41
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.54296875,
+          "mean_fitness": 5.962119102478027,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01778,
+      "lr": 0.000256,
+      "dt_s": 16.47
+    },
+    {
+      "gen": 64,
+      "train_fitness": 7.1942,
+      "train_pass_rate": 0.6445,
+      "train_fake_lifts": 18,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.34687501192092896,
+          "mean_fitness": 5.0343017578125,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 7.659359931945801,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.800000011920929,
+          "mean_fitness": 9.167975425720215,
+          "fake_lifts": 18
+        }
+      },
+      "sigma": 0.01771,
+      "lr": 0.000254,
+      "dt_s": 16.931
+    },
+    {
+      "gen": 65,
+      "train_fitness": 7.1084,
+      "train_pass_rate": 0.7344,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.828125,
+          "mean_fitness": 8.622305870056152,
+          "fake_lifts": 4
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.953125,
+          "mean_fitness": 6.730218410491943,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.328125,
+          "mean_fitness": 4.458626747131348,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01764,
+      "lr": 0.000253,
+      "dt_s": 15.924
+    },
+    {
+      "gen": 66,
+      "train_fitness": 7.4171,
+      "train_pass_rate": 0.6823,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.73046875,
+          "mean_fitness": 6.325106620788574,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.4593749940395355,
+          "mean_fitness": 6.253658771514893,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 10.812032699584961,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01758,
+      "lr": 0.000252,
+      "dt_s": 15.635
+    },
+    {
+      "gen": 67,
+      "train_fitness": 6.5926,
+      "train_pass_rate": 0.6797,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.921875,
+          "mean_fitness": 10.498725891113281,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.675000011920929,
+          "mean_fitness": 6.202701091766357,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.50390625,
+          "mean_fitness": 4.150362968444824,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01751,
+      "lr": 0.00025,
+      "dt_s": 17.024
+    },
+    {
+      "gen": 68,
+      "train_fitness": 7.9943,
+      "train_pass_rate": 0.7552,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 7.5312323570251465,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.921875,
+          "mean_fitness": 9.688841819763184,
+          "fake_lifts": 3
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.5104166865348816,
+          "mean_fitness": 5.068185329437256,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01744,
+      "lr": 0.000249,
+      "dt_s": 15.721
+    },
+    {
+      "gen": 69,
+      "train_fitness": 6.3911,
+      "train_pass_rate": 0.582,
+      "train_fake_lifts": 40,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.296875,
+          "mean_fitness": 2.818997383117676,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.856249988079071,
+          "mean_fitness": 9.304547309875488,
+          "fake_lifts": 40
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.453125,
+          "mean_fitness": 5.428442001342773,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01736,
+      "lr": 0.000247,
+      "dt_s": 16.671
+    },
+    {
+      "gen": 70,
+      "train_fitness": 6.0736,
+      "train_pass_rate": 0.5482,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 576,
+          "pass_rate": 0.5104166865348816,
+          "mean_fitness": 5.38115119934082,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.625,
+          "mean_fitness": 7.7824625968933105,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.734375,
+          "mean_fitness": 8.887397766113281,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.01729,
+      "lr": 0.000246,
+      "dt_s": 15.345,
+      "val_pass_rate": 0.7574,
+      "val_mean_fitness": 7.8444,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8529411764705882,
+          "mean_fitness": 9.488140380996114,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.874089696828057,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.527210726457484,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 71,
+      "train_fitness": 7.2472,
+      "train_pass_rate": 0.7057,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.4401041865348816,
+          "mean_fitness": 4.689059257507324,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.98046875,
+          "mean_fitness": 10.897869110107422,
+          "fake_lifts": 2
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.953125,
+          "mean_fitness": 7.620125770568848,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01722,
+      "lr": 0.000244,
+      "dt_s": 15.778
+    },
+    {
+      "gen": 72,
+      "train_fitness": 6.5672,
+      "train_pass_rate": 0.6471,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7187500596046448,
+          "mean_fitness": 7.008460998535156,
+          "fake_lifts": 12
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 5.623168468475342,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.578125,
+          "mean_fitness": 6.167044639587402,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01715,
+      "lr": 0.000243,
+      "dt_s": 16.178
+    },
+    {
+      "gen": 73,
+      "train_fitness": 4.9959,
+      "train_pass_rate": 0.4414,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.4895833432674408,
+          "mean_fitness": 4.2132415771484375,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 11.303150177001953,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.09375,
+          "mean_fitness": 3.0162930488586426,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01707,
+      "lr": 0.000241,
+      "dt_s": 14.586
+    },
+    {
+      "gen": 74,
+      "train_fitness": 7.1053,
+      "train_pass_rate": 0.6367,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9375,
+          "mean_fitness": 10.537296295166016,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.4973958432674408,
+          "mean_fitness": 6.021054744720459,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6145833730697632,
+          "mean_fitness": 5.841928482055664,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.017,
+      "lr": 0.00024,
+      "dt_s": 17.881
+    },
+    {
+      "gen": 75,
+      "train_fitness": 6.2593,
+      "train_pass_rate": 0.5625,
+      "train_fake_lifts": 16,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.550000011920929,
+          "mean_fitness": 5.161418437957764,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.859375,
+          "mean_fitness": 9.222665786743164,
+          "fake_lifts": 16
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.35546875,
+          "mean_fitness": 5.408986568450928,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01693,
+      "lr": 0.000239,
+      "dt_s": 15.579
+    },
+    {
+      "gen": 76,
+      "train_fitness": 7.8073,
+      "train_pass_rate": 0.668,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.95703125,
+          "mean_fitness": 10.847818374633789,
+          "fake_lifts": 2
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.3671875,
+          "mean_fitness": 5.863648891448975,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 7.557394027709961,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01685,
+      "lr": 0.000237,
+      "dt_s": 15.839
+    },
+    {
+      "gen": 77,
+      "train_fitness": 7.192,
+      "train_pass_rate": 0.7396,
+      "train_fake_lifts": 57,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.6328125,
+          "mean_fitness": 7.33383846282959,
+          "fake_lifts": 57
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.7291666865348816,
+          "mean_fitness": 6.342742443084717,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9635416865348816,
+          "mean_fitness": 7.757688522338867,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01677,
+      "lr": 0.000235,
+      "dt_s": 17.172
+    },
+    {
+      "gen": 78,
+      "train_fitness": 7.4272,
+      "train_pass_rate": 0.6276,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.940625011920929,
+          "mean_fitness": 10.465246200561523,
+          "fake_lifts": 12
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.3515625,
+          "mean_fitness": 3.984811305999756,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.4739583432674408,
+          "mean_fitness": 6.95346736907959,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0167,
+      "lr": 0.000234,
+      "dt_s": 15.51
+    },
+    {
+      "gen": 79,
+      "train_fitness": 8.6372,
+      "train_pass_rate": 0.8828,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.75,
+          "mean_fitness": 7.590230941772461,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9593750238418579,
+          "mean_fitness": 10.386618614196777,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9322916865348816,
+          "mean_fitness": 7.117516994476318,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01662,
+      "lr": 0.000232,
+      "dt_s": 16.81
+    },
+    {
+      "gen": 80,
+      "train_fitness": 6.5693,
+      "train_pass_rate": 0.6979,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.4583333432674408,
+          "mean_fitness": 4.059478759765625,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.875,
+          "mean_fitness": 9.156072616577148,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 1.0,
+          "mean_fitness": 9.002299308776855,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01654,
+      "lr": 0.000231,
+      "dt_s": 15.09,
+      "val_pass_rate": 0.7426,
+      "val_mean_fitness": 7.6844,
+      "val_fake_lifts": 6,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8088235294117647,
+          "mean_fitness": 9.108897855176645,
+          "fake_lifts": 6,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.848639158641591,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.67134741825216,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 81,
+      "train_fitness": 7.8016,
+      "train_pass_rate": 0.707,
+      "train_fake_lifts": 19,
+      "per_skill_train": {
+        "pick": {
+          "n": 512,
+          "pass_rate": 0.810546875,
+          "mean_fitness": 8.850787162780762,
+          "fake_lifts": 19
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 2.4244189262390137,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 6.796216011047363,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01646,
+      "lr": 0.000229,
+      "dt_s": 15.195
+    },
+    {
+      "gen": 82,
+      "train_fitness": 7.0374,
+      "train_pass_rate": 0.8659,
+      "train_fake_lifts": 24,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.9713541865348816,
+          "mean_fitness": 8.572490692138672,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.640625,
+          "mean_fitness": 5.427545547485352,
+          "fake_lifts": 24
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 5.652029037475586,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01639,
+      "lr": 0.000228,
+      "dt_s": 17.045
+    },
+    {
+      "gen": 83,
+      "train_fitness": 6.6186,
+      "train_pass_rate": 0.6758,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 6.352397918701172,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.79296875,
+          "mean_fitness": 7.959436416625977,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 5.274502754211426,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01631,
+      "lr": 0.000226,
+      "dt_s": 15.995
+    },
+    {
+      "gen": 84,
+      "train_fitness": 6.0122,
+      "train_pass_rate": 0.5938,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9609375,
+          "mean_fitness": 9.65551471710205,
+          "fake_lifts": 5
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.3046875,
+          "mean_fitness": 3.2199974060058594,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.6640625,
+          "mean_fitness": 6.659153938293457,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01623,
+      "lr": 0.000225,
+      "dt_s": 16.058
+    },
+    {
+      "gen": 85,
+      "train_fitness": 6.5125,
+      "train_pass_rate": 0.6406,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.7265625,
+          "mean_fitness": 4.385066986083984,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.2916666865348816,
+          "mean_fitness": 4.8367509841918945,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.78125,
+          "mean_fitness": 9.219792366027832,
+          "fake_lifts": 2
+        }
+      },
+      "sigma": 0.01615,
+      "lr": 0.000223,
+      "dt_s": 15.4
+    },
+    {
+      "gen": 86,
+      "train_fitness": 8.2318,
+      "train_pass_rate": 0.7318,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9947916865348816,
+          "mean_fitness": 6.751071929931641,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9156250357627869,
+          "mean_fitness": 10.756301879882812,
+          "fake_lifts": 9
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.3046875,
+          "mean_fitness": 6.18675422668457,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01607,
+      "lr": 0.000221,
+      "dt_s": 16.098
+    },
+    {
+      "gen": 87,
+      "train_fitness": 7.0416,
+      "train_pass_rate": 0.6875,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.8515625,
+          "mean_fitness": 8.309542655944824,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.3968749940395355,
+          "mean_fitness": 4.394650936126709,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.953125,
+          "mean_fitness": 9.762527465820312,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01598,
+      "lr": 0.00022,
+      "dt_s": 16.193
+    },
+    {
+      "gen": 88,
+      "train_fitness": 8.1613,
+      "train_pass_rate": 0.8125,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.9270833730697632,
+          "mean_fitness": 9.941744804382324,
+          "fake_lifts": 2
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.59765625,
+          "mean_fitness": 6.390486717224121,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.8984375,
+          "mean_fitness": 6.361621379852295,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0159,
+      "lr": 0.000218,
+      "dt_s": 17.271
+    },
+    {
+      "gen": 89,
+      "train_fitness": 6.9123,
+      "train_pass_rate": 0.5938,
+      "train_fake_lifts": 8,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9479166865348816,
+          "mean_fitness": 10.606071472167969,
+          "fake_lifts": 8
+        },
+        "place": {
+          "n": 512,
+          "pass_rate": 0.41015625,
+          "mean_fitness": 5.718369483947754,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 5.381989002227783,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01582,
+      "lr": 0.000216,
+      "dt_s": 17.832
+    },
+    {
+      "gen": 90,
+      "train_fitness": 7.0587,
+      "train_pass_rate": 0.5625,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 4.30599308013916,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.40312501788139343,
+          "mean_fitness": 6.1716532707214355,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.746874988079071,
+          "mean_fitness": 9.046829223632812,
+          "fake_lifts": 7
+        }
+      },
+      "sigma": 0.01574,
+      "lr": 0.000215,
+      "dt_s": 16.465,
+      "val_pass_rate": 0.7353,
+      "val_mean_fitness": 7.7547,
+      "val_fake_lifts": 6,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8088235294117647,
+          "mean_fitness": 9.141417454709025,
+          "fake_lifts": 6,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 6.873787122614243,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.862084616633022,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 91,
+      "train_fitness": 7.9331,
+      "train_pass_rate": 0.8112,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.7265625,
+          "mean_fitness": 7.331581115722656,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.734375,
+          "mean_fitness": 5.687619686126709,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.97265625,
+          "mean_fitness": 10.780139923095703,
+          "fake_lifts": 4
+        }
+      },
+      "sigma": 0.01566,
+      "lr": 0.000213,
+      "dt_s": 15.962
+    },
+    {
+      "gen": 92,
+      "train_fitness": 7.9125,
+      "train_pass_rate": 0.7279,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.565625011920929,
+          "mean_fitness": 5.2227325439453125,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.981249988079071,
+          "mean_fitness": 11.796046257019043,
+          "fake_lifts": 2
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 4.928078651428223,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01557,
+      "lr": 0.000211,
+      "dt_s": 14.591
+    },
+    {
+      "gen": 93,
+      "train_fitness": 5.5146,
+      "train_pass_rate": 0.4297,
+      "train_fake_lifts": 23,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.5234375,
+          "mean_fitness": 5.675503730773926,
+          "fake_lifts": 23
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.2578125,
+          "mean_fitness": 5.168611526489258,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.4921875,
+          "mean_fitness": 5.724096298217773,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01549,
+      "lr": 0.00021,
+      "dt_s": 16.672
+    },
+    {
+      "gen": 94,
+      "train_fitness": 7.6506,
+      "train_pass_rate": 0.7526,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6145833730697632,
+          "mean_fitness": 7.127738952636719,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.8828125,
+          "mean_fitness": 10.348058700561523,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.731249988079071,
+          "mean_fitness": 5.806244850158691,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01541,
+      "lr": 0.000208,
+      "dt_s": 16.32
+    },
+    {
+      "gen": 95,
+      "train_fitness": 7.4528,
+      "train_pass_rate": 0.6159,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5,
+          "mean_fitness": 6.393303871154785,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.940625011920929,
+          "mean_fitness": 10.193293571472168,
+          "fake_lifts": 6
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.09375,
+          "mean_fitness": 3.250525951385498,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01532,
+      "lr": 0.000206,
+      "dt_s": 17.932
+    },
+    {
+      "gen": 96,
+      "train_fitness": 5.2239,
+      "train_pass_rate": 0.6406,
+      "train_fake_lifts": 100,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7526041865348816,
+          "mean_fitness": 5.642416954040527,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.47187501192092896,
+          "mean_fitness": 4.934543609619141,
+          "fake_lifts": 100
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.8125,
+          "mean_fitness": 4.160089492797852,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01524,
+      "lr": 0.000205,
+      "dt_s": 14.087
+    },
+    {
+      "gen": 97,
+      "train_fitness": 7.8659,
+      "train_pass_rate": 0.7773,
+      "train_fake_lifts": 13,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.703125,
+          "mean_fitness": 8.095019340515137,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.859375,
+          "mean_fitness": 9.84628677368164,
+          "fake_lifts": 13
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.76953125,
+          "mean_fitness": 5.656298637390137,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01515,
+      "lr": 0.000203,
+      "dt_s": 16.384
+    },
+    {
+      "gen": 98,
+      "train_fitness": 7.4232,
+      "train_pass_rate": 0.7539,
+      "train_fake_lifts": 40,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 7.466728210449219,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.6875,
+          "mean_fitness": 7.5129828453063965,
+          "fake_lifts": 40
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9739583730697632,
+          "mean_fitness": 7.200066566467285,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01507,
+      "lr": 0.000201,
+      "dt_s": 15.797
+    },
+    {
+      "gen": 99,
+      "train_fitness": 6.821,
+      "train_pass_rate": 0.7018,
+      "train_fake_lifts": 24,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.875,
+          "mean_fitness": 8.551811218261719,
+          "fake_lifts": 24
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6510416865348816,
+          "mean_fitness": 4.9485907554626465,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.59375,
+          "mean_fitness": 6.559690952301025,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01499,
+      "lr": 0.0002,
+      "dt_s": 17.307
+    },
+    {
+      "gen": 100,
+      "train_fitness": 6.1105,
+      "train_pass_rate": 0.5065,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.20937500894069672,
+          "mean_fitness": 5.3891167640686035,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6458333730697632,
+          "mean_fitness": 7.001650810241699,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.7734375,
+          "mean_fitness": 6.343984603881836,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0149,
+      "lr": 0.000198,
+      "dt_s": 15.595,
+      "val_pass_rate": 0.7574,
+      "val_mean_fitness": 7.7842,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8235294117647058,
+          "mean_fitness": 9.204833233695554,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 6.981846171266892,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.74511898615781,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 101,
+      "train_fitness": 7.327,
+      "train_pass_rate": 0.7539,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7369791865348816,
+          "mean_fitness": 6.22283935546875,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7250000238418579,
+          "mean_fitness": 7.708188056945801,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 12.045805931091309,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01482,
+      "lr": 0.000196,
+      "dt_s": 15.86
+    },
+    {
+      "gen": 102,
+      "train_fitness": 7.9234,
+      "train_pass_rate": 0.7279,
+      "train_fake_lifts": 18,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4479166865348816,
+          "mean_fitness": 6.304572582244873,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.67578125,
+          "mean_fitness": 5.66853141784668,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9375,
+          "mean_fitness": 10.69866943359375,
+          "fake_lifts": 18
+        }
+      },
+      "sigma": 0.01473,
+      "lr": 0.000195,
+      "dt_s": 16.095
+    },
+    {
+      "gen": 103,
+      "train_fitness": 7.0994,
+      "train_pass_rate": 0.6927,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.6875,
+          "mean_fitness": 7.67996883392334,
+          "fake_lifts": 5
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.659375011920929,
+          "mean_fitness": 6.060953617095947,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.7552083730697632,
+          "mean_fitness": 8.056161880493164,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01464,
+      "lr": 0.000193,
+      "dt_s": 15.36
+    },
+    {
+      "gen": 104,
+      "train_fitness": 7.1093,
+      "train_pass_rate": 0.8138,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 4.204452037811279,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.96484375,
+          "mean_fitness": 8.724051475524902,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 7.560472011566162,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01456,
+      "lr": 0.000191,
+      "dt_s": 16.14
+    },
+    {
+      "gen": 105,
+      "train_fitness": 5.5135,
+      "train_pass_rate": 0.5964,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 7.460383415222168,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 448,
+          "pass_rate": 0.59375,
+          "mean_fitness": 5.245255947113037,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 3.532015323638916,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01447,
+      "lr": 0.000189,
+      "dt_s": 14.461
+    },
+    {
+      "gen": 106,
+      "train_fitness": 6.5405,
+      "train_pass_rate": 0.6927,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.765625,
+          "mean_fitness": 8.616466522216797,
+          "fake_lifts": 6
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.859375,
+          "mean_fitness": 5.77446174621582,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3489583432674408,
+          "mean_fitness": 4.102075099945068,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01439,
+      "lr": 0.000188,
+      "dt_s": 16.169
+    },
+    {
+      "gen": 107,
+      "train_fitness": 7.2845,
+      "train_pass_rate": 0.6927,
+      "train_fake_lifts": 52,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.6584821939468384,
+          "mean_fitness": 7.611222743988037,
+          "fake_lifts": 52
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 4.539149761199951,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9010416865348816,
+          "mean_fitness": 8.352283477783203,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0143,
+      "lr": 0.000186,
+      "dt_s": 15.631
+    },
+    {
+      "gen": 108,
+      "train_fitness": 6.2593,
+      "train_pass_rate": 0.5964,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "push": {
+          "n": 128,
+          "pass_rate": 0.875,
+          "mean_fitness": 6.230759143829346,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.4296875,
+          "mean_fitness": 5.570492744445801,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.70703125,
+          "mean_fitness": 7.30686616897583,
+          "fake_lifts": 4
+        }
+      },
+      "sigma": 0.01422,
+      "lr": 0.000184,
+      "dt_s": 17.323
+    },
+    {
+      "gen": 109,
+      "train_fitness": 8.2229,
+      "train_pass_rate": 0.806,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.940625011920929,
+          "mean_fitness": 10.551186561584473,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.878125011920929,
+          "mean_fitness": 6.761854648590088,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.2890625,
+          "mean_fitness": 6.054901599884033,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01413,
+      "lr": 0.000183,
+      "dt_s": 15.972
+    },
+    {
+      "gen": 110,
+      "train_fitness": 5.6584,
+      "train_pass_rate": 0.4661,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.65625,
+          "mean_fitness": 6.880061149597168,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 5.211879730224609,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.20000000298023224,
+          "mean_fitness": 4.948864459991455,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01404,
+      "lr": 0.000181,
+      "dt_s": 16.888,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.8725,
+      "val_fake_lifts": 3,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8382352941176471,
+          "mean_fitness": 9.397280441925806,
+          "fake_lifts": 3,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.920928541351767,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.7746653907439285,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 111,
+      "train_fitness": 6.7452,
+      "train_pass_rate": 0.6576,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.6656250357627869,
+          "mean_fitness": 7.918704509735107,
+          "fake_lifts": 4
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.6640625,
+          "mean_fitness": 5.425558090209961,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6354166865348816,
+          "mean_fitness": 6.548868179321289,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01396,
+      "lr": 0.000179,
+      "dt_s": 15.654
+    },
+    {
+      "gen": 112,
+      "train_fitness": 7.2501,
+      "train_pass_rate": 0.7161,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.6770833730697632,
+          "mean_fitness": 6.97489070892334,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.706250011920929,
+          "mean_fitness": 7.832143306732178,
+          "fake_lifts": 4
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 5.991267204284668,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01387,
+      "lr": 0.000177,
+      "dt_s": 17.4
+    },
+    {
+      "gen": 113,
+      "train_fitness": 6.0032,
+      "train_pass_rate": 0.5,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6041666865348816,
+          "mean_fitness": 7.797297477722168,
+          "fake_lifts": 4
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.6625000238418579,
+          "mean_fitness": 6.923343181610107,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.21875,
+          "mean_fitness": 3.507359266281128,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01378,
+      "lr": 0.000176,
+      "dt_s": 15.033
+    },
+    {
+      "gen": 114,
+      "train_fitness": 8.9287,
+      "train_pass_rate": 0.9648,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.9397321939468384,
+          "mean_fitness": 9.989421844482422,
+          "fake_lifts": 6
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 6.6881489753723145,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 1.0,
+          "mean_fitness": 7.947532653808594,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0137,
+      "lr": 0.000174,
+      "dt_s": 16.43
+    },
+    {
+      "gen": 115,
+      "train_fitness": 5.8429,
+      "train_pass_rate": 0.5951,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6510416865348816,
+          "mean_fitness": 7.878310680389404,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.737500011920929,
+          "mean_fitness": 6.248690605163574,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.375,
+          "mean_fitness": 3.8090643882751465,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01361,
+      "lr": 0.000172,
+      "dt_s": 16.247
+    },
+    {
+      "gen": 116,
+      "train_fitness": 6.4102,
+      "train_pass_rate": 0.6484,
+      "train_fake_lifts": 47,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7630208730697632,
+          "mean_fitness": 6.8064727783203125,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.5234375,
+          "mean_fitness": 6.267335414886475,
+          "fake_lifts": 47
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5546875,
+          "mean_fitness": 5.507226943969727,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01353,
+      "lr": 0.000171,
+      "dt_s": 14.47
+    },
+    {
+      "gen": 117,
+      "train_fitness": 6.2251,
+      "train_pass_rate": 0.5378,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.94921875,
+          "mean_fitness": 10.506250381469727,
+          "fake_lifts": 5
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.25390625,
+          "mean_fitness": 4.0406575202941895,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.41015625,
+          "mean_fitness": 4.128364562988281,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01344,
+      "lr": 0.000169,
+      "dt_s": 16.27
+    },
+    {
+      "gen": 118,
+      "train_fitness": 7.6817,
+      "train_pass_rate": 0.7799,
+      "train_fake_lifts": 17,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.7369791865348816,
+          "mean_fitness": 7.901156425476074,
+          "fake_lifts": 17
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 7.8563432693481445,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 5.491747856140137,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01336,
+      "lr": 0.000167,
+      "dt_s": 16.414
+    },
+    {
+      "gen": 119,
+      "train_fitness": 8.8171,
+      "train_pass_rate": 0.7643,
+      "train_fake_lifts": 47,
+      "per_skill_train": {
+        "pick": {
+          "n": 512,
+          "pass_rate": 0.833984375,
+          "mean_fitness": 9.735020637512207,
+          "fake_lifts": 47
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.7083333730697632,
+          "mean_fitness": 7.093364715576172,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.375,
+          "mean_fitness": 6.645133018493652,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01327,
+      "lr": 0.000165,
+      "dt_s": 15.758
+    },
+    {
+      "gen": 120,
+      "train_fitness": 6.9998,
+      "train_pass_rate": 0.6523,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.39453125,
+          "mean_fitness": 4.956385612487793,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.5520833730697632,
+          "mean_fitness": 3.9491374492645264,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.918749988079071,
+          "mean_fitness": 10.464961051940918,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.01318,
+      "lr": 0.000164,
+      "dt_s": 15.649,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.8485,
+      "val_fake_lifts": 6,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8235294117647058,
+          "mean_fitness": 9.425358564976383,
+          "fake_lifts": 6,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.857514405951781,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.685727308778202,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 121,
+      "train_fitness": 6.6496,
+      "train_pass_rate": 0.6992,
+      "train_fake_lifts": 43,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.75,
+          "mean_fitness": 5.264583587646484,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.2447916716337204,
+          "mean_fitness": 3.9665353298187256,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9312500357627869,
+          "mean_fitness": 9.36740779876709,
+          "fake_lifts": 43
+        }
+      },
+      "sigma": 0.0131,
+      "lr": 0.000162,
+      "dt_s": 15.534
+    },
+    {
+      "gen": 122,
+      "train_fitness": 5.9662,
+      "train_pass_rate": 0.5091,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.22812500596046448,
+          "mean_fitness": 3.495176315307617,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3489583432674408,
+          "mean_fitness": 4.227989196777344,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.98046875,
+          "mean_fitness": 10.35854434967041,
+          "fake_lifts": 4
+        }
+      },
+      "sigma": 0.01301,
+      "lr": 0.00016,
+      "dt_s": 15.142
+    },
+    {
+      "gen": 123,
+      "train_fitness": 6.3684,
+      "train_pass_rate": 0.6302,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.703125,
+          "mean_fitness": 5.46087646484375,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.640625,
+          "mean_fitness": 7.517056941986084,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.453125,
+          "mean_fitness": 4.737512588500977,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01293,
+      "lr": 0.000159,
+      "dt_s": 15.726
+    },
+    {
+      "gen": 124,
+      "train_fitness": 7.4789,
+      "train_pass_rate": 0.7539,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.840624988079071,
+          "mean_fitness": 8.560640335083008,
+          "fake_lifts": 7
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5687500238418579,
+          "mean_fitness": 5.94832706451416,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.600711822509766,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01285,
+      "lr": 0.000157,
+      "dt_s": 15.595
+    },
+    {
+      "gen": 125,
+      "train_fitness": 7.4734,
+      "train_pass_rate": 0.7122,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.574999988079071,
+          "mean_fitness": 7.022865295410156,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 8.512155532836914,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.92578125,
+          "mean_fitness": 7.257590293884277,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01276,
+      "lr": 0.000155,
+      "dt_s": 16.107
+    },
+    {
+      "gen": 126,
+      "train_fitness": 6.7334,
+      "train_pass_rate": 0.5859,
+      "train_fake_lifts": 45,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5718750357627869,
+          "mean_fitness": 6.417613506317139,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.34375,
+          "mean_fitness": 4.094095230102539,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.78515625,
+          "mean_fitness": 9.107597351074219,
+          "fake_lifts": 45
+        }
+      },
+      "sigma": 0.01268,
+      "lr": 0.000154,
+      "dt_s": 16.227
+    },
+    {
+      "gen": 127,
+      "train_fitness": 7.3262,
+      "train_pass_rate": 0.724,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.45703125,
+          "mean_fitness": 4.100920677185059,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.75,
+          "mean_fitness": 7.896411895751953,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.96484375,
+          "mean_fitness": 9.981413841247559,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.01259,
+      "lr": 0.000152,
+      "dt_s": 14.829
+    },
+    {
+      "gen": 128,
+      "train_fitness": 8.2826,
+      "train_pass_rate": 0.7253,
+      "train_fake_lifts": 14,
+      "per_skill_train": {
+        "place": {
+          "n": 64,
+          "pass_rate": 0.71875,
+          "mean_fitness": 7.745844841003418,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 512,
+          "pass_rate": 0.921875,
+          "mean_fitness": 10.098599433898926,
+          "fake_lifts": 14
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.203125,
+          "mean_fitness": 3.6190052032470703,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01251,
+      "lr": 0.00015,
+      "dt_s": 16.155
+    },
+    {
+      "gen": 129,
+      "train_fitness": 7.2689,
+      "train_pass_rate": 0.6823,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.97265625,
+          "mean_fitness": 10.599900245666504,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.590624988079071,
+          "mean_fitness": 5.850733280181885,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4479166865348816,
+          "mean_fitness": 5.191214561462402,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01243,
+      "lr": 0.000149,
+      "dt_s": 16.209
+    },
+    {
+      "gen": 130,
+      "train_fitness": 8.0498,
+      "train_pass_rate": 0.5768,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.9754464626312256,
+          "mean_fitness": 11.188879013061523,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.0078125,
+          "mean_fitness": 3.7174062728881836,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.0625,
+          "mean_fitness": 3.405344009399414,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01234,
+      "lr": 0.000147,
+      "dt_s": 15.49,
+      "val_pass_rate": 0.7647,
+      "val_mean_fitness": 7.791,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8529411764705882,
+          "mean_fitness": 9.336800564299612,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.082209723837235,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.4083679984597595,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 131,
+      "train_fitness": 8.7274,
+      "train_pass_rate": 0.8841,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.7916666865348816,
+          "mean_fitness": 6.220414161682129,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.9642857313156128,
+          "mean_fitness": 10.131141662597656,
+          "fake_lifts": 6
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.7421875,
+          "mean_fitness": 7.5745978355407715,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01226,
+      "lr": 0.000145,
+      "dt_s": 15.762
+    },
+    {
+      "gen": 132,
+      "train_fitness": 5.4298,
+      "train_pass_rate": 0.5208,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "push": {
+          "n": 448,
+          "pass_rate": 0.6004464626312256,
+          "mean_fitness": 5.172945499420166,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.34375,
+          "mean_fitness": 5.40611457824707,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.5078125,
+          "mean_fitness": 6.364239692687988,
+          "fake_lifts": 5
+        }
+      },
+      "sigma": 0.01218,
+      "lr": 0.000144,
+      "dt_s": 15.245
+    },
+    {
+      "gen": 133,
+      "train_fitness": 7.3425,
+      "train_pass_rate": 0.7357,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.5,
+          "mean_fitness": 6.73757266998291,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9791666865348816,
+          "mean_fitness": 5.538883209228516,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.778124988079071,
+          "mean_fitness": 8.908584594726562,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.0121,
+      "lr": 0.000142,
+      "dt_s": 15.39
+    },
+    {
+      "gen": 134,
+      "train_fitness": 7.5599,
+      "train_pass_rate": 0.7083,
+      "train_fake_lifts": 68,
+      "per_skill_train": {
+        "pick": {
+          "n": 512,
+          "pass_rate": 0.740234375,
+          "mean_fitness": 8.823291778564453,
+          "fake_lifts": 68
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.59375,
+          "mean_fitness": 7.179370880126953,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 4.317531585693359,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01202,
+      "lr": 0.00014,
+      "dt_s": 14.984
+    },
+    {
+      "gen": 135,
+      "train_fitness": 6.9054,
+      "train_pass_rate": 0.6315,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.94140625,
+          "mean_fitness": 8.318843841552734,
+          "fake_lifts": 3
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.5078125,
+          "mean_fitness": 6.728703498840332,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.4453125,
+          "mean_fitness": 5.668530464172363,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01193,
+      "lr": 0.000139,
+      "dt_s": 16.66
+    },
+    {
+      "gen": 136,
+      "train_fitness": 6.765,
+      "train_pass_rate": 0.6615,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 6.285304546356201,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 7.412700653076172,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6640625,
+          "mean_fitness": 6.680957317352295,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01185,
+      "lr": 0.000137,
+      "dt_s": 15.621
+    },
+    {
+      "gen": 137,
+      "train_fitness": 7.5494,
+      "train_pass_rate": 0.651,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.39375001192092896,
+          "mean_fitness": 4.517028331756592,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.95703125,
+          "mean_fitness": 11.296619415283203,
+          "fake_lifts": 2
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.671875,
+          "mean_fitness": 7.607241630554199,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01177,
+      "lr": 0.000135,
+      "dt_s": 14.843
+    },
+    {
+      "gen": 138,
+      "train_fitness": 7.3533,
+      "train_pass_rate": 0.7812,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.9244791865348816,
+          "mean_fitness": 6.8269362449646,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.565625011920929,
+          "mean_fitness": 7.188456058502197,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 11.335742950439453,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01169,
+      "lr": 0.000134,
+      "dt_s": 14.898
+    },
+    {
+      "gen": 139,
+      "train_fitness": 7.0315,
+      "train_pass_rate": 0.5482,
+      "train_fake_lifts": 11,
+      "per_skill_train": {
+        "place": {
+          "n": 512,
+          "pass_rate": 0.46875,
+          "mean_fitness": 6.341257572174072,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 1.0073109865188599,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9427083730697632,
+          "mean_fitness": 10.880180358886719,
+          "fake_lifts": 11
+        }
+      },
+      "sigma": 0.01161,
+      "lr": 0.000132,
+      "dt_s": 17.51
+    },
+    {
+      "gen": 140,
+      "train_fitness": 5.66,
+      "train_pass_rate": 0.5065,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.5520833730697632,
+          "mean_fitness": 5.437203407287598,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.30078125,
+          "mean_fitness": 4.106988906860352,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.78125,
+          "mean_fitness": 9.434436798095703,
+          "fake_lifts": 5
+        }
+      },
+      "sigma": 0.01154,
+      "lr": 0.000131,
+      "dt_s": 16.562,
+      "val_pass_rate": 0.7426,
+      "val_mean_fitness": 7.7079,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8088235294117647,
+          "mean_fitness": 9.10893636678948,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 7.01788308690576,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.595803828800426,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 141,
+      "train_fitness": 6.954,
+      "train_pass_rate": 0.7865,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 5.189690589904785,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9947916865348816,
+          "mean_fitness": 8.710419654846191,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.8177083730697632,
+          "mean_fitness": 8.72612190246582,
+          "fake_lifts": 7
+        }
+      },
+      "sigma": 0.01146,
+      "lr": 0.000129,
+      "dt_s": 16.389
+    },
+    {
+      "gen": 142,
+      "train_fitness": 6.7535,
+      "train_pass_rate": 0.6133,
+      "train_fake_lifts": 29,
+      "per_skill_train": {
+        "push": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 6.943660736083984,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.715624988079071,
+          "mean_fitness": 7.8911004066467285,
+          "fake_lifts": 29
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.4635416865348816,
+          "mean_fitness": 5.773841857910156,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01138,
+      "lr": 0.000128,
+      "dt_s": 14.956
+    },
+    {
+      "gen": 143,
+      "train_fitness": 7.6239,
+      "train_pass_rate": 0.7201,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8098958730697632,
+          "mean_fitness": 8.885271072387695,
+          "fake_lifts": 9
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5562500357627869,
+          "mean_fitness": 6.077500820159912,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 7.787518501281738,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0113,
+      "lr": 0.000126,
+      "dt_s": 16.427
+    },
+    {
+      "gen": 144,
+      "train_fitness": 6.5718,
+      "train_pass_rate": 0.7487,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.73828125,
+          "mean_fitness": 5.755403995513916,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.79296875,
+          "mean_fitness": 7.5832319259643555,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.71484375,
+          "mean_fitness": 6.376836776733398,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.01123,
+      "lr": 0.000125,
+      "dt_s": 14.065
+    },
+    {
+      "gen": 145,
+      "train_fitness": 7.1136,
+      "train_pass_rate": 0.6432,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.9453125,
+          "mean_fitness": 10.062435150146484,
+          "fake_lifts": 6
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.484375,
+          "mean_fitness": 5.411904335021973,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.5,
+          "mean_fitness": 5.866385459899902,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01115,
+      "lr": 0.000123,
+      "dt_s": 16.577
+    },
+    {
+      "gen": 146,
+      "train_fitness": 6.6884,
+      "train_pass_rate": 0.7982,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7447916865348816,
+          "mean_fitness": 5.866860866546631,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.984375,
+          "mean_fitness": 7.7438836097717285,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.5859375,
+          "mean_fitness": 7.041897296905518,
+          "fake_lifts": 10
+        }
+      },
+      "sigma": 0.01107,
+      "lr": 0.000121,
+      "dt_s": 15.88
+    },
+    {
+      "gen": 147,
+      "train_fitness": 5.7257,
+      "train_pass_rate": 0.4661,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.41015625,
+          "mean_fitness": 5.201669216156006,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.328125,
+          "mean_fitness": 4.942840576171875,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 9.12252426147461,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.011,
+      "lr": 0.00012,
+      "dt_s": 15.225
+    },
+    {
+      "gen": 148,
+      "train_fitness": 6.097,
+      "train_pass_rate": 0.6328,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.5104166865348816,
+          "mean_fitness": 4.262113571166992,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.4140625,
+          "mean_fitness": 4.3525614738464355,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.92578125,
+          "mean_fitness": 9.72152328491211,
+          "fake_lifts": 7
+        }
+      },
+      "sigma": 0.01093,
+      "lr": 0.000119,
+      "dt_s": 15.637
+    },
+    {
+      "gen": 149,
+      "train_fitness": 6.9392,
+      "train_pass_rate": 0.694,
+      "train_fake_lifts": 19,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.7750000357627869,
+          "mean_fitness": 8.899528503417969,
+          "fake_lifts": 19
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7421875,
+          "mean_fitness": 5.816441535949707,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 3.8736391067504883,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01085,
+      "lr": 0.000117,
+      "dt_s": 14.133
+    },
+    {
+      "gen": 150,
+      "train_fitness": 6.611,
+      "train_pass_rate": 0.6107,
+      "train_fake_lifts": 59,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.546875,
+          "mean_fitness": 5.950401306152344,
+          "fake_lifts": 59
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.921875,
+          "mean_fitness": 8.865034103393555,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.45703125,
+          "mean_fitness": 5.746247291564941,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01078,
+      "lr": 0.000116,
+      "dt_s": 14.818,
+      "val_pass_rate": 0.7574,
+      "val_mean_fitness": 7.7988,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8382352941176471,
+          "mean_fitness": 9.347047379349961,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.887405977529638,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.613845173050375,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 151,
+      "train_fitness": 7.0417,
+      "train_pass_rate": 0.7383,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 448,
+          "pass_rate": 0.6964285969734192,
+          "mean_fitness": 5.363882064819336,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 7.921207427978516,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 11.595046997070312,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01071,
+      "lr": 0.000114,
+      "dt_s": 14.393
+    },
+    {
+      "gen": 152,
+      "train_fitness": 5.8567,
+      "train_pass_rate": 0.5169,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.3125,
+          "mean_fitness": 4.897756099700928,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.625,
+          "mean_fitness": 5.463377475738525,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9140625,
+          "mean_fitness": 9.520036697387695,
+          "fake_lifts": 2
+        }
+      },
+      "sigma": 0.01064,
+      "lr": 0.000113,
+      "dt_s": 16.908
+    },
+    {
+      "gen": 153,
+      "train_fitness": 6.1003,
+      "train_pass_rate": 0.6693,
+      "train_fake_lifts": 16,
+      "per_skill_train": {
+        "place": {
+          "n": 128,
+          "pass_rate": 0.7890625,
+          "mean_fitness": 8.146851539611816,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6510416865348816,
+          "mean_fitness": 5.190011024475098,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.63671875,
+          "mean_fitness": 6.4423322677612305,
+          "fake_lifts": 16
+        }
+      },
+      "sigma": 0.01056,
+      "lr": 0.000111,
+      "dt_s": 14.508
+    },
+    {
+      "gen": 154,
+      "train_fitness": 8.2759,
+      "train_pass_rate": 0.8555,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9375,
+          "mean_fitness": 11.291621208190918,
+          "fake_lifts": 10
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.7578125,
+          "mean_fitness": 7.288783073425293,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.8843750357627869,
+          "mean_fitness": 7.256129741668701,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01049,
+      "lr": 0.00011,
+      "dt_s": 15.753
+    },
+    {
+      "gen": 155,
+      "train_fitness": 6.5212,
+      "train_pass_rate": 0.5924,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 640,
+          "pass_rate": 0.621874988079071,
+          "mean_fitness": 6.961042881011963,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.4453125,
+          "mean_fitness": 4.3219780921936035,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01042,
+      "lr": 0.000108,
+      "dt_s": 16.45
+    },
+    {
+      "gen": 156,
+      "train_fitness": 7.4588,
+      "train_pass_rate": 0.6315,
+      "train_fake_lifts": 66,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7968750596046448,
+          "mean_fitness": 9.014810562133789,
+          "fake_lifts": 66
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 4.45196533203125,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 6.522910118103027,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01036,
+      "lr": 0.000107,
+      "dt_s": 14.603
+    },
+    {
+      "gen": 157,
+      "train_fitness": 6.4259,
+      "train_pass_rate": 0.5521,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.6953125,
+          "mean_fitness": 7.130757808685303,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.86328125,
+          "mean_fitness": 8.90046501159668,
+          "fake_lifts": 6
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.09765625,
+          "mean_fitness": 3.2465600967407227,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01029,
+      "lr": 0.000106,
+      "dt_s": 15.448
+    },
+    {
+      "gen": 158,
+      "train_fitness": 7.8732,
+      "train_pass_rate": 0.7044,
+      "train_fake_lifts": 24,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.5,
+          "mean_fitness": 4.73619270324707,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.9140625,
+          "mean_fitness": 10.72998332977295,
+          "fake_lifts": 24
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.484375,
+          "mean_fitness": 5.57697057723999,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01022,
+      "lr": 0.000104,
+      "dt_s": 14.663
+    },
+    {
+      "gen": 159,
+      "train_fitness": 6.8214,
+      "train_pass_rate": 0.7956,
+      "train_fake_lifts": 64,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.7875000238418579,
+          "mean_fitness": 7.894547939300537,
+          "fake_lifts": 64
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.5677083730697632,
+          "mean_fitness": 6.546150207519531,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.9765625,
+          "mean_fitness": 5.686334609985352,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01015,
+      "lr": 0.000103,
+      "dt_s": 15.175
+    },
+    {
+      "gen": 160,
+      "train_fitness": 7.0693,
+      "train_pass_rate": 0.6081,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.24375000596046448,
+          "mean_fitness": 5.439742565155029,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.815625011920929,
+          "mean_fitness": 8.217519760131836,
+          "fake_lifts": 10
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.272797584533691,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01009,
+      "lr": 0.000102,
+      "dt_s": 16.485,
+      "val_pass_rate": 0.7353,
+      "val_mean_fitness": 7.7231,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8088235294117647,
+          "mean_fitness": 9.231367354445597,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.079439022961785,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.350353584570043,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 161,
+      "train_fitness": 8.3187,
+      "train_pass_rate": 0.8151,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.96875,
+          "mean_fitness": 11.020755767822266,
+          "fake_lifts": 5
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.773826599121094,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 448,
+          "pass_rate": 0.6964285969734192,
+          "mean_fitness": 7.030611991882324,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.01002,
+      "lr": 0.0001,
+      "dt_s": 13.95
+    },
+    {
+      "gen": 162,
+      "train_fitness": 5.4743,
+      "train_pass_rate": 0.5456,
+      "train_fake_lifts": 19,
+      "per_skill_train": {
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.3671875,
+          "mean_fitness": 2.5233423709869385,
+          "fake_lifts": 19
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9427083730697632,
+          "mean_fitness": 7.751750469207764,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 448,
+          "pass_rate": 0.4263392984867096,
+          "mean_fitness": 5.341366291046143,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00996,
+      "lr": 9.9e-05,
+      "dt_s": 16.403
+    },
+    {
+      "gen": 163,
+      "train_fitness": 7.7015,
+      "train_pass_rate": 0.7604,
+      "train_fake_lifts": 4,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.734375,
+          "mean_fitness": 8.39257526397705,
+          "fake_lifts": 4
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.55078125,
+          "mean_fitness": 5.288079261779785,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.99609375,
+          "mean_fitness": 9.42371654510498,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0099,
+      "lr": 9.8e-05,
+      "dt_s": 15.19
+    },
+    {
+      "gen": 164,
+      "train_fitness": 4.4942,
+      "train_pass_rate": 0.5104,
+      "train_fake_lifts": 37,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.5687500238418579,
+          "mean_fitness": 5.7721943855285645,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.59375,
+          "mean_fitness": 4.84051513671875,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.375,
+          "mean_fitness": 2.637106418609619,
+          "fake_lifts": 37
+        }
+      },
+      "sigma": 0.00983,
+      "lr": 9.7e-05,
+      "dt_s": 16.917
+    },
+    {
+      "gen": 165,
+      "train_fitness": 5.7625,
+      "train_pass_rate": 0.5169,
+      "train_fake_lifts": 13,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.5625,
+          "mean_fitness": 7.118481636047363,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.421875,
+          "mean_fitness": 3.906486988067627,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6145833730697632,
+          "mean_fitness": 7.047848701477051,
+          "fake_lifts": 13
+        }
+      },
+      "sigma": 0.00977,
+      "lr": 9.5e-05,
+      "dt_s": 14.852
+    },
+    {
+      "gen": 166,
+      "train_fitness": 7.1353,
+      "train_pass_rate": 0.6979,
+      "train_fake_lifts": 29,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.6171875,
+          "mean_fitness": 7.431934833526611,
+          "fake_lifts": 29
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.7421875,
+          "mean_fitness": 6.8910417556762695,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.734375,
+          "mean_fitness": 7.082889080047607,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00971,
+      "lr": 9.4e-05,
+      "dt_s": 14.672
+    },
+    {
+      "gen": 167,
+      "train_fitness": 7.105,
+      "train_pass_rate": 0.7148,
+      "train_fake_lifts": 10,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.581250011920929,
+          "mean_fitness": 5.276914119720459,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.91796875,
+          "mean_fitness": 9.277326583862305,
+          "fake_lifts": 10
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 7.255388259887695,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00965,
+      "lr": 9.3e-05,
+      "dt_s": 14.891
+    },
+    {
+      "gen": 168,
+      "train_fitness": 6.8841,
+      "train_pass_rate": 0.6784,
+      "train_fake_lifts": 16,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.390625,
+          "mean_fitness": 5.0462870597839355,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.875,
+          "mean_fitness": 7.808056831359863,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.8958333730697632,
+          "mean_fitness": 8.715105056762695,
+          "fake_lifts": 16
+        }
+      },
+      "sigma": 0.00959,
+      "lr": 9.2e-05,
+      "dt_s": 15.054
+    },
+    {
+      "gen": 169,
+      "train_fitness": 7.718,
+      "train_pass_rate": 0.8294,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.74609375,
+          "mean_fitness": 6.1916704177856445,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.984375,
+          "mean_fitness": 11.991153717041016,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 448,
+          "pass_rate": 0.8549107313156128,
+          "mean_fitness": 7.979698657989502,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00954,
+      "lr": 9.1e-05,
+      "dt_s": 16.211
+    },
+    {
+      "gen": 170,
+      "train_fitness": 6.8348,
+      "train_pass_rate": 0.7799,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 128,
+          "pass_rate": 0.9296875,
+          "mean_fitness": 6.934433460235596,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 448,
+          "pass_rate": 0.8102678656578064,
+          "mean_fitness": 7.271695137023926,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.609375,
+          "mean_fitness": 5.749015808105469,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00948,
+      "lr": 9e-05,
+      "dt_s": 16.631,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.7293,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8235294117647058,
+          "mean_fitness": 9.125676459249329,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.026857747751124,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.639132766162648,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 171,
+      "train_fitness": 8.2621,
+      "train_pass_rate": 0.7148,
+      "train_fake_lifts": 8,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.59375,
+          "mean_fitness": 7.135608196258545,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.9140625,
+          "mean_fitness": 10.013952255249023,
+          "fake_lifts": 8
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4375,
+          "mean_fitness": 5.884984493255615,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00942,
+      "lr": 8.8e-05,
+      "dt_s": 15.71
+    },
+    {
+      "gen": 172,
+      "train_fitness": 8.0419,
+      "train_pass_rate": 0.8385,
+      "train_fake_lifts": 25,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7790178656578064,
+          "mean_fitness": 8.746954917907715,
+          "fake_lifts": 25
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.94921875,
+          "mean_fitness": 6.753321170806885,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.8125,
+          "mean_fitness": 8.261205673217773,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00937,
+      "lr": 8.7e-05,
+      "dt_s": 15.222
+    },
+    {
+      "gen": 173,
+      "train_fitness": 7.8017,
+      "train_pass_rate": 0.7057,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "push": {
+          "n": 128,
+          "pass_rate": 0.0859375,
+          "mean_fitness": 1.72908353805542,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.8995535969734192,
+          "mean_fitness": 9.67656135559082,
+          "fake_lifts": 12
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6666666865348816,
+          "mean_fitness": 7.475262641906738,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00931,
+      "lr": 8.6e-05,
+      "dt_s": 16.478
+    },
+    {
+      "gen": 174,
+      "train_fitness": 7.2052,
+      "train_pass_rate": 0.6966,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 448,
+          "pass_rate": 0.4955357313156128,
+          "mean_fitness": 6.209333896636963,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 9.923262596130371,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.9609375,
+          "mean_fitness": 6.613483905792236,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00926,
+      "lr": 8.5e-05,
+      "dt_s": 15.407
+    },
+    {
+      "gen": 175,
+      "train_fitness": 6.3232,
+      "train_pass_rate": 0.5599,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 256,
+          "pass_rate": 0.1796875,
+          "mean_fitness": 3.509492874145508,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8333333730697632,
+          "mean_fitness": 8.437431335449219,
+          "fake_lifts": 3
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 5.607892036437988,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00921,
+      "lr": 8.4e-05,
+      "dt_s": 15.707
+    },
+    {
+      "gen": 176,
+      "train_fitness": 6.9239,
+      "train_pass_rate": 0.6289,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.4000000059604645,
+          "mean_fitness": 4.7439961433410645,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.91015625,
+          "mean_fitness": 9.728151321411133,
+          "fake_lifts": 5
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6354166865348816,
+          "mean_fitness": 6.818102836608887,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00916,
+      "lr": 8.3e-05,
+      "dt_s": 14.833
+    },
+    {
+      "gen": 177,
+      "train_fitness": 9.3289,
+      "train_pass_rate": 0.974,
+      "train_fake_lifts": 15,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 1.0,
+          "mean_fitness": 9.340948104858398,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9468750357627869,
+          "mean_fitness": 10.958564758300781,
+          "fake_lifts": 15
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.98828125,
+          "mean_fitness": 7.282711029052734,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00911,
+      "lr": 8.2e-05,
+      "dt_s": 15.525
+    },
+    {
+      "gen": 178,
+      "train_fitness": 8.1247,
+      "train_pass_rate": 0.6536,
+      "train_fake_lifts": 14,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.41875001788139343,
+          "mean_fitness": 5.162835121154785,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.9583333730697632,
+          "mean_fitness": 11.064918518066406,
+          "fake_lifts": 14
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 5.293144226074219,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00906,
+      "lr": 8.1e-05,
+      "dt_s": 14.647
+    },
+    {
+      "gen": 179,
+      "train_fitness": 7.4256,
+      "train_pass_rate": 0.6081,
+      "train_fake_lifts": 59,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.7879464626312256,
+          "mean_fitness": 8.966438293457031,
+          "fake_lifts": 59
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.0,
+          "mean_fitness": 3.6607799530029297,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.59375,
+          "mean_fitness": 6.3403449058532715,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00901,
+      "lr": 8e-05,
+      "dt_s": 15.168
+    },
+    {
+      "gen": 180,
+      "train_fitness": 6.1659,
+      "train_pass_rate": 0.5612,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.71875,
+          "mean_fitness": 8.319766998291016,
+          "fake_lifts": 12
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.574999988079071,
+          "mean_fitness": 5.85718297958374,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.328125,
+          "mean_fitness": 3.8087222576141357,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00896,
+      "lr": 7.9e-05,
+      "dt_s": 14.595,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.7658,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8235294117647058,
+          "mean_fitness": 9.155434723286067,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 6.89818494460162,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.853965790832744,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 181,
+      "train_fitness": 6.3693,
+      "train_pass_rate": 0.4987,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.39375001192092896,
+          "mean_fitness": 5.768441677093506,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 1.0,
+          "mean_fitness": 10.775104522705078,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.25390625,
+          "mean_fitness": 3.8159849643707275,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00891,
+      "lr": 7.8e-05,
+      "dt_s": 15.89
+    },
+    {
+      "gen": 182,
+      "train_fitness": 5.8208,
+      "train_pass_rate": 0.4336,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.0052083334885537624,
+          "mean_fitness": 2.2965707778930664,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.7406250238418579,
+          "mean_fitness": 8.585901260375977,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.37109375,
+          "mean_fitness": 5.007448196411133,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00887,
+      "lr": 7.7e-05,
+      "dt_s": 15.728
+    },
+    {
+      "gen": 183,
+      "train_fitness": 8.2897,
+      "train_pass_rate": 0.8112,
+      "train_fake_lifts": 70,
+      "per_skill_train": {
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.8258928656578064,
+          "mean_fitness": 10.08314037322998,
+          "fake_lifts": 70
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.7239583730697632,
+          "mean_fitness": 5.108914375305176,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.890625,
+          "mean_fitness": 6.783799648284912,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00883,
+      "lr": 7.7e-05,
+      "dt_s": 15.152
+    },
+    {
+      "gen": 184,
+      "train_fitness": 7.0892,
+      "train_pass_rate": 0.6862,
+      "train_fake_lifts": 16,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.84765625,
+          "mean_fitness": 8.798909187316895,
+          "fake_lifts": 16
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.6000000238418579,
+          "mean_fitness": 6.0500359535217285,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.6145833730697632,
+          "mean_fitness": 6.541411399841309,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00878,
+      "lr": 7.6e-05,
+      "dt_s": 17.368
+    },
+    {
+      "gen": 185,
+      "train_fitness": 5.0796,
+      "train_pass_rate": 0.3958,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 576,
+          "pass_rate": 0.4201388955116272,
+          "mean_fitness": 5.202989101409912,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3229166865348816,
+          "mean_fitness": 4.709274768829346,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00874,
+      "lr": 7.5e-05,
+      "dt_s": 16.087
+    },
+    {
+      "gen": 186,
+      "train_fitness": 7.068,
+      "train_pass_rate": 0.6198,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.5572916865348816,
+          "mean_fitness": 6.331889629364014,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.375,
+          "mean_fitness": 3.689377784729004,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 11.918719291687012,
+          "fake_lifts": 1
+        }
+      },
+      "sigma": 0.0087,
+      "lr": 7.4e-05,
+      "dt_s": 16.77
+    },
+    {
+      "gen": 187,
+      "train_fitness": 6.5505,
+      "train_pass_rate": 0.5781,
+      "train_fake_lifts": 47,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.5078125,
+          "mean_fitness": 6.926141262054443,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.778124988079071,
+          "mean_fitness": 6.661790370941162,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": 3.740166664123535,
+          "fake_lifts": 47
+        }
+      },
+      "sigma": 0.00866,
+      "lr": 7.3e-05,
+      "dt_s": 16.514
+    },
+    {
+      "gen": 188,
+      "train_fitness": 6.9135,
+      "train_pass_rate": 0.6667,
+      "train_fake_lifts": 47,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.65625,
+          "mean_fitness": 5.255793571472168,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.5250000357627869,
+          "mean_fitness": 7.023430824279785,
+          "fake_lifts": 47
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9166666865348816,
+          "mean_fitness": 8.94070053100586,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00862,
+      "lr": 7.2e-05,
+      "dt_s": 13.34
+    },
+    {
+      "gen": 189,
+      "train_fitness": 5.9806,
+      "train_pass_rate": 0.4948,
+      "train_fake_lifts": 14,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.7942708730697632,
+          "mean_fitness": 7.448299407958984,
+          "fake_lifts": 14
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.23125000298023224,
+          "mean_fitness": 4.953661918640137,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.015625,
+          "mean_fitness": 2.309473991394043,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00858,
+      "lr": 7.2e-05,
+      "dt_s": 17.884
+    },
+    {
+      "gen": 190,
+      "train_fitness": 7.7047,
+      "train_pass_rate": 0.7005,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.96875,
+          "mean_fitness": 11.173971176147461,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.34375,
+          "mean_fitness": 4.742766857147217,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.6328125,
+          "mean_fitness": 5.589592456817627,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00855,
+      "lr": 7.1e-05,
+      "dt_s": 14.889,
+      "val_pass_rate": 0.7353,
+      "val_mean_fitness": 7.6674,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8382352941176471,
+          "mean_fitness": 9.165939441936857,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6176470588235294,
+          "mean_fitness": 6.717590500326717,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6470588235294118,
+          "mean_fitness": 5.620296660591574,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 191,
+      "train_fitness": 6.6556,
+      "train_pass_rate": 0.668,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 448,
+          "pass_rate": 0.4799107313156128,
+          "mean_fitness": 5.11459493637085,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.890625,
+          "mean_fitness": 6.789909362792969,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 11.84745979309082,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00851,
+      "lr": 7e-05,
+      "dt_s": 15.175
+    },
+    {
+      "gen": 192,
+      "train_fitness": 5.8416,
+      "train_pass_rate": 0.487,
+      "train_fake_lifts": 3,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.4947916865348816,
+          "mean_fitness": 6.099333763122559,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.25,
+          "mean_fitness": 3.086346387863159,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9375,
+          "mean_fitness": 10.578664779663086,
+          "fake_lifts": 3
+        }
+      },
+      "sigma": 0.00848,
+      "lr": 7e-05,
+      "dt_s": 15.655
+    },
+    {
+      "gen": 193,
+      "train_fitness": 5.7814,
+      "train_pass_rate": 0.4935,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.859375,
+          "mean_fitness": 8.363718032836914,
+          "fake_lifts": 12
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.359375,
+          "mean_fitness": 4.375786781311035,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.3812499940395355,
+          "mean_fitness": 5.356386661529541,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00844,
+      "lr": 6.9e-05,
+      "dt_s": 15.793
+    },
+    {
+      "gen": 194,
+      "train_fitness": 6.5503,
+      "train_pass_rate": 0.5951,
+      "train_fake_lifts": 8,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6276041865348816,
+          "mean_fitness": 6.055187225341797,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3333333432674408,
+          "mean_fitness": 5.997956275939941,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.7916666865348816,
+          "mean_fitness": 8.09295654296875,
+          "fake_lifts": 8
+        }
+      },
+      "sigma": 0.00841,
+      "lr": 6.8e-05,
+      "dt_s": 15.261
+    },
+    {
+      "gen": 195,
+      "train_fitness": 7.6016,
+      "train_pass_rate": 0.7643,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.5062500238418579,
+          "mean_fitness": 5.51139497756958,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.96484375,
+          "mean_fitness": 9.680806159973145,
+          "fake_lifts": 5
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9270833730697632,
+          "mean_fitness": 8.312845230102539,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00838,
+      "lr": 6.8e-05,
+      "dt_s": 14.581
+    },
+    {
+      "gen": 196,
+      "train_fitness": 8.2045,
+      "train_pass_rate": 0.806,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 384,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 5.589339256286621,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 9.25756549835205,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.940625011920929,
+          "mean_fitness": 11.13219165802002,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00835,
+      "lr": 6.7e-05,
+      "dt_s": 14.203
+    },
+    {
+      "gen": 197,
+      "train_fitness": 7.0509,
+      "train_pass_rate": 0.6497,
+      "train_fake_lifts": 7,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.7578125,
+          "mean_fitness": 6.752254486083984,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.3968749940395355,
+          "mean_fitness": 5.667922496795654,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9270833730697632,
+          "mean_fitness": 9.754158973693848,
+          "fake_lifts": 7
+        }
+      },
+      "sigma": 0.00832,
+      "lr": 6.6e-05,
+      "dt_s": 15.291
+    },
+    {
+      "gen": 198,
+      "train_fitness": 7.4242,
+      "train_pass_rate": 0.7305,
+      "train_fake_lifts": 38,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8046875,
+          "mean_fitness": 9.009944915771484,
+          "fake_lifts": 38
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 6.112102508544922,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.65625,
+          "mean_fitness": 5.564800262451172,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0083,
+      "lr": 6.6e-05,
+      "dt_s": 16.955
+    },
+    {
+      "gen": 199,
+      "train_fitness": 6.6145,
+      "train_pass_rate": 0.5742,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "place": {
+          "n": 448,
+          "pass_rate": 0.4352678656578064,
+          "mean_fitness": 5.623429775238037,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 11.46986198425293,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.4375,
+          "mean_fitness": 2.8004751205444336,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00827,
+      "lr": 6.5e-05,
+      "dt_s": 15.388
+    },
+    {
+      "gen": 200,
+      "train_fitness": 8.5537,
+      "train_pass_rate": 0.7643,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.3958333432674408,
+          "mean_fitness": 4.770210266113281,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 448,
+          "pass_rate": 0.8549107313156128,
+          "mean_fitness": 10.10058879852295,
+          "fake_lifts": 1
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 8.814644813537598,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00825,
+      "lr": 6.5e-05,
+      "dt_s": 15.514,
+      "val_pass_rate": 0.75,
+      "val_mean_fitness": 7.7162,
+      "val_fake_lifts": 5,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8088235294117647,
+          "mean_fitness": 9.08358956785763,
+          "fake_lifts": 5,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.0624396310133095,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.635038221583647,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 201,
+      "train_fitness": 7.9113,
+      "train_pass_rate": 0.7982,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "place": {
+          "n": 512,
+          "pass_rate": 0.720703125,
+          "mean_fitness": 7.285239219665527,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.9479166865348816,
+          "mean_fitness": 9.460648536682129,
+          "fake_lifts": 1
+        },
+        "push": {
+          "n": 64,
+          "pass_rate": 0.96875,
+          "mean_fitness": 8.271585464477539,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00822,
+      "lr": 6.4e-05,
+      "dt_s": 16.704
+    },
+    {
+      "gen": 202,
+      "train_fitness": 6.9967,
+      "train_pass_rate": 0.6797,
+      "train_fake_lifts": 9,
+      "per_skill_train": {
+        "push": {
+          "n": 320,
+          "pass_rate": 0.528124988079071,
+          "mean_fitness": 4.696217060089111,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.75,
+          "mean_fitness": 8.723182678222656,
+          "fake_lifts": 9
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 0.8828125,
+          "mean_fitness": 8.431804656982422,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0082,
+      "lr": 6.4e-05,
+      "dt_s": 14.992
+    },
+    {
+      "gen": 203,
+      "train_fitness": 7.1664,
+      "train_pass_rate": 0.6667,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.9895833730697632,
+          "mean_fitness": 7.685495376586914,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 384,
+          "pass_rate": 0.3385416865348816,
+          "mean_fitness": 5.1036577224731445,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 1.0,
+          "mean_fitness": 10.7728910446167,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00818,
+      "lr": 6.4e-05,
+      "dt_s": 16.005
+    },
+    {
+      "gen": 204,
+      "train_fitness": 6.1289,
+      "train_pass_rate": 0.6146,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 448,
+          "pass_rate": 0.504464328289032,
+          "mean_fitness": 4.831881046295166,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 128,
+          "pass_rate": 0.9921875,
+          "mean_fitness": 12.018988609313965,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6197916865348816,
+          "mean_fitness": 5.228396415710449,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00816,
+      "lr": 6.3e-05,
+      "dt_s": 14.242
+    },
+    {
+      "gen": 205,
+      "train_fitness": 7.1711,
+      "train_pass_rate": 0.7799,
+      "train_fake_lifts": 82,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.9791666865348816,
+          "mean_fitness": 9.254096031188965,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 384,
+          "pass_rate": 0.7942708730697632,
+          "mean_fitness": 6.799588203430176,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.5520833730697632,
+          "mean_fitness": 5.831274032592773,
+          "fake_lifts": 82
+        }
+      },
+      "sigma": 0.00814,
+      "lr": 6.3e-05,
+      "dt_s": 15.027
+    },
+    {
+      "gen": 206,
+      "train_fitness": 7.9723,
+      "train_pass_rate": 0.7969,
+      "train_fake_lifts": 20,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.7890625,
+          "mean_fitness": 9.48957633972168,
+          "fake_lifts": 20
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.7718750238418579,
+          "mean_fitness": 6.907721042633057,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.8489583730697632,
+          "mean_fitness": 7.723483085632324,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00812,
+      "lr": 6.2e-05,
+      "dt_s": 15.714
+    },
+    {
+      "gen": 207,
+      "train_fitness": 6.3371,
+      "train_pass_rate": 0.6576,
+      "train_fake_lifts": 29,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.62890625,
+          "mean_fitness": 6.729911804199219,
+          "fake_lifts": 29
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.5218750238418579,
+          "mean_fitness": 4.916243553161621,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.921875,
+          "mean_fitness": 8.181331634521484,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.0081,
+      "lr": 6.2e-05,
+      "dt_s": 14.508
+    },
+    {
+      "gen": 208,
+      "train_fitness": 6.5228,
+      "train_pass_rate": 0.6276,
+      "train_fake_lifts": 14,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.92578125,
+          "mean_fitness": 7.4394636154174805,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.0,
+          "mean_fitness": 2.5168588161468506,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.765625,
+          "mean_fitness": 8.193144798278809,
+          "fake_lifts": 14
+        }
+      },
+      "sigma": 0.00809,
+      "lr": 6.2e-05,
+      "dt_s": 14.913
+    },
+    {
+      "gen": 209,
+      "train_fitness": 6.9473,
+      "train_pass_rate": 0.6042,
+      "train_fake_lifts": 5,
+      "per_skill_train": {
+        "place": {
+          "n": 192,
+          "pass_rate": 0.6510416865348816,
+          "mean_fitness": 7.210082530975342,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.35546875,
+          "mean_fitness": 4.521986961364746,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.7750000357627869,
+          "mean_fitness": 8.729814529418945,
+          "fake_lifts": 5
+        }
+      },
+      "sigma": 0.00807,
+      "lr": 6.1e-05,
+      "dt_s": 14.843
+    },
+    {
+      "gen": 210,
+      "train_fitness": 6.9224,
+      "train_pass_rate": 0.668,
+      "train_fake_lifts": 11,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.7734375,
+          "mean_fitness": 9.119333267211914,
+          "fake_lifts": 11
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.6000000238418579,
+          "mean_fitness": 5.916934490203857,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.640625,
+          "mean_fitness": 5.668939113616943,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00806,
+      "lr": 6.1e-05,
+      "dt_s": 14.253,
+      "val_pass_rate": 0.7574,
+      "val_mean_fitness": 7.778,
+      "val_fake_lifts": 4,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8382352941176471,
+          "mean_fitness": 9.222283901537166,
+          "fake_lifts": 4,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.102555832442115,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 5.564779527047101,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    },
+    {
+      "gen": 211,
+      "train_fitness": 7.4372,
+      "train_pass_rate": 0.6458,
+      "train_fake_lifts": 1,
+      "per_skill_train": {
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8307291865348816,
+          "mean_fitness": 8.889235496520996,
+          "fake_lifts": 1
+        },
+        "push": {
+          "n": 192,
+          "pass_rate": 0.578125,
+          "mean_fitness": 6.181365489959717,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.34375,
+          "mean_fitness": 5.7891340255737305,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00805,
+      "lr": 6.1e-05,
+      "dt_s": 14.156
+    },
+    {
+      "gen": 212,
+      "train_fitness": 7.6642,
+      "train_pass_rate": 0.7656,
+      "train_fake_lifts": 6,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.8072916865348816,
+          "mean_fitness": 7.116751670837402,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.625,
+          "mean_fitness": 6.743267059326172,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 384,
+          "pass_rate": 0.8151041865348816,
+          "mean_fitness": 8.398382186889648,
+          "fake_lifts": 6
+        }
+      },
+      "sigma": 0.00804,
+      "lr": 6.1e-05,
+      "dt_s": 16.508
+    },
+    {
+      "gen": 213,
+      "train_fitness": 5.7034,
+      "train_pass_rate": 0.5169,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.546875,
+          "mean_fitness": 4.975307464599609,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.6614583730697632,
+          "mean_fitness": 7.143648147583008,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.40625,
+          "mean_fitness": 5.421616554260254,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00803,
+      "lr": 6.1e-05,
+      "dt_s": 15.931
+    },
+    {
+      "gen": 214,
+      "train_fitness": 7.5885,
+      "train_pass_rate": 0.6315,
+      "train_fake_lifts": 38,
+      "per_skill_train": {
+        "push": {
+          "n": 192,
+          "pass_rate": 0.4895833432674408,
+          "mean_fitness": 5.608954429626465,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.793749988079071,
+          "mean_fitness": 9.287317276000977,
+          "fake_lifts": 38
+        },
+        "place": {
+          "n": 256,
+          "pass_rate": 0.53515625,
+          "mean_fitness": 6.949660778045654,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00802,
+      "lr": 6e-05,
+      "dt_s": 15.024
+    },
+    {
+      "gen": 215,
+      "train_fitness": 6.2478,
+      "train_pass_rate": 0.7188,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "place": {
+          "n": 384,
+          "pass_rate": 0.7942708730697632,
+          "mean_fitness": 7.1632208824157715,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 0.0,
+          "mean_fitness": -0.12477783858776093,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.7718750238418579,
+          "mean_fitness": 6.423699855804443,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00802,
+      "lr": 6e-05,
+      "dt_s": 16.138
+    },
+    {
+      "gen": 216,
+      "train_fitness": 5.8885,
+      "train_pass_rate": 0.6589,
+      "train_fake_lifts": 0,
+      "per_skill_train": {
+        "push": {
+          "n": 576,
+          "pass_rate": 0.5451388955116272,
+          "mean_fitness": 4.798228740692139,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 64,
+          "pass_rate": 1.0,
+          "mean_fitness": 9.048531532287598,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 128,
+          "pass_rate": 1.0,
+          "mean_fitness": 9.214502334594727,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00801,
+      "lr": 6e-05,
+      "dt_s": 13.351
+    },
+    {
+      "gen": 217,
+      "train_fitness": 6.8291,
+      "train_pass_rate": 0.6445,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "pick": {
+          "n": 256,
+          "pass_rate": 0.9453125,
+          "mean_fitness": 8.997213363647461,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 320,
+          "pass_rate": 0.5562500357627869,
+          "mean_fitness": 5.66279935836792,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.390625,
+          "mean_fitness": 5.8821234703063965,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.00801,
+      "lr": 6e-05,
+      "dt_s": 14.403
+    },
+    {
+      "gen": 218,
+      "train_fitness": 7.7565,
+      "train_pass_rate": 0.638,
+      "train_fake_lifts": 2,
+      "per_skill_train": {
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.9281250238418579,
+          "mean_fitness": 11.120233535766602,
+          "fake_lifts": 2
+        },
+        "push": {
+          "n": 128,
+          "pass_rate": 0.5,
+          "mean_fitness": 4.950677394866943,
+          "fake_lifts": 0
+        },
+        "place": {
+          "n": 320,
+          "pass_rate": 0.40312501788139343,
+          "mean_fitness": 5.5150017738342285,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.008,
+      "lr": 6e-05,
+      "dt_s": 16.714
+    },
+    {
+      "gen": 219,
+      "train_fitness": 6.9675,
+      "train_pass_rate": 0.6354,
+      "train_fake_lifts": 12,
+      "per_skill_train": {
+        "place": {
+          "n": 320,
+          "pass_rate": 0.559374988079071,
+          "mean_fitness": 6.140017986297607,
+          "fake_lifts": 0
+        },
+        "push": {
+          "n": 256,
+          "pass_rate": 0.58203125,
+          "mean_fitness": 5.680191993713379,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 192,
+          "pass_rate": 0.8333333730697632,
+          "mean_fitness": 10.062893867492676,
+          "fake_lifts": 12
+        }
+      },
+      "sigma": 0.008,
+      "lr": 6e-05,
+      "dt_s": 16.297
+    },
+    {
+      "gen": 220,
+      "train_fitness": 6.4638,
+      "train_pass_rate": 0.6003,
+      "train_fake_lifts": 48,
+      "per_skill_train": {
+        "push": {
+          "n": 256,
+          "pass_rate": 0.48828125,
+          "mean_fitness": 4.405779838562012,
+          "fake_lifts": 0
+        },
+        "pick": {
+          "n": 320,
+          "pass_rate": 0.846875011920929,
+          "mean_fitness": 9.402587890625,
+          "fake_lifts": 48
+        },
+        "place": {
+          "n": 192,
+          "pass_rate": 0.3385416865348816,
+          "mean_fitness": 4.309802055358887,
+          "fake_lifts": 0
+        }
+      },
+      "sigma": 0.008,
+      "lr": 6e-05,
+      "dt_s": 14.324,
+      "val_pass_rate": 0.7721,
+      "val_mean_fitness": 8.0225,
+      "val_fake_lifts": 3,
+      "val_per_skill": {
+        "pick": {
+          "n": 68,
+          "pass_rate": 0.8529411764705882,
+          "mean_fitness": 9.578386483823552,
+          "fake_lifts": 3,
+          "nan_trials": 0
+        },
+        "place": {
+          "n": 34,
+          "pass_rate": 0.6764705882352942,
+          "mean_fitness": 7.115792968693902,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        },
+        "push": {
+          "n": 34,
+          "pass_rate": 0.7058823529411765,
+          "mean_fitness": 5.817384509479298,
+          "fake_lifts": 0,
+          "nan_trials": 0
+        }
+      }
+    }
+  ]
+}
