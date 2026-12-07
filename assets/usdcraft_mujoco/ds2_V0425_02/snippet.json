@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0425_02",
+  "category": "Kitchen Sponge",
+  "title": "A pale blue dish sponge about 10 by 6 cm and 4 cm thick with a rounded edge and an open-cell texture. It is very soft...",
+  "prompt": "A pale blue dish sponge about 10 by 6 cm and 4 cm thick with a rounded edge and an open-cell texture. It is very soft and bends under pressure, and there are no hard parts. A hand grips and squeezes it, and it rests lying flat on a counter.",
+  "physics_type": "flex_soft",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0425_02_flex",
+  "is_deformable": true,
+  "asset_xml": "<material name=\"uc_ds2_V0425_02_mat_0_0\" rgba=\"0.660 0.790 0.900 1.000\" specular=\"0.05\" shininess=\"0.05\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0.02700\">\n  <flexcomp name=\"uc_ds2_V0425_02_flex\" type=\"box\" count=\"4 3 3\" spacing=\"0.03333 0.03000 0.02000\" radius=\"0.00400\" dim=\"3\" mass=\"0.0720\" material=\"uc_ds2_V0425_02_mat_0_0\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"1.10 0.01 0.0005\" solref=\"0.018 1.4\" solimp=\"0.90 0.96 0.002\"/>\n    <edge damping=\"0.080\"/>\n    <elasticity young=\"2500.0\" poisson=\"0.350\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.05000000074505806,
+    0.029999999329447746,
+    0.019999999552965164
+  ],
+  "mass_kg": 0.07200000000000001,
+  "friction_slide": 1.4
+}

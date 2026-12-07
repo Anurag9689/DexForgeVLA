@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds_R083_01",
+  "category": "Spoon",
+  "title": "Stainless Tablespoon",
+  "prompt": "Stainless steel tablespoon 19 cm long. It has an oval bowl 4 cm wide, a long tapered handle with a rounded tip, and a polished finish. To eat, the user grips the handle and scoops food with the bowl; it has no joints, resting with its bowl facing up, with a solid stable footprint and every surface fully rigid; every part is a rigid body, with no deformable, cloth, soft-volume or dynamic rod parts.",
+  "physics_type": "rigid",
+  "target_body_name": "target_item",
+  "flex_name": "",
+  "is_deformable": false,
+  "asset_xml": "<mesh name=\"uc_ds_R083_01_vis_0\" file=\"meshes/vis_0.obj\"/>\n<material name=\"uc_ds_R083_01_mat_0_0\" rgba=\"0.800 0.810 0.820 1.000\" specular=\"0.66\" shininess=\"0.57\"/>\n<mesh name=\"uc_ds_R083_01_col_0\" file=\"meshes/col_0.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_1\" file=\"meshes/col_1.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_2\" file=\"meshes/col_2.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_3\" file=\"meshes/col_3.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_4\" file=\"meshes/col_4.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_5\" file=\"meshes/col_5.obj\"/>\n<mesh name=\"uc_ds_R083_01_col_6\" file=\"meshes/col_6.obj\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0\">\n  <freejoint name=\"uc_ds_R083_01_free\"/>\n  <geom name=\"target_item_vis_0\" type=\"mesh\" mesh=\"uc_ds_R083_01_vis_0\" material=\"uc_ds_R083_01_mat_0_0\" contype=\"0\" conaffinity=\"0\" mass=\"0\"/>\n  <geom name=\"target_item_col_0\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_0\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_1\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_1\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_2\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_2\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_3\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_3\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_4\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_4\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_5\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_5\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n  <geom name=\"target_item_col_6\" type=\"mesh\" mesh=\"uc_ds_R083_01_col_6\" mass=\"0.00605\" friction=\"0.78 0.005 0.0005\" condim=\"4\" solimp=\"0.9 0.95 0.001\" solref=\"0.01 1\" group=\"3\" rgba=\"0.6 0.6 0.6 0\"/>\n</body>",
+  "obb_half": [
+    0.09499849937856197,
+    0.019996000453829765,
+    0.007262500002980232
+  ],
+  "mass_kg": 0.04234975948929787,
+  "friction_slide": 0.78
+}

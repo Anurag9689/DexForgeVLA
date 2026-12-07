@@ -1,0 +1,29 @@
+<mujoco model="uc_ds_R083_01">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <asset>
+    <mesh name="uc_ds_R083_01_vis_0" file="meshes/vis_0.obj"/>
+<material name="uc_ds_R083_01_mat_0_0" rgba="0.800 0.810 0.820 1.000" specular="0.66" shininess="0.57"/>
+<mesh name="uc_ds_R083_01_col_0" file="meshes/col_0.obj"/>
+<mesh name="uc_ds_R083_01_col_1" file="meshes/col_1.obj"/>
+<mesh name="uc_ds_R083_01_col_2" file="meshes/col_2.obj"/>
+<mesh name="uc_ds_R083_01_col_3" file="meshes/col_3.obj"/>
+<mesh name="uc_ds_R083_01_col_4" file="meshes/col_4.obj"/>
+<mesh name="uc_ds_R083_01_col_5" file="meshes/col_5.obj"/>
+<mesh name="uc_ds_R083_01_col_6" file="meshes/col_6.obj"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1" diffuse="0.9 0.9 0.9"/>
+    <geom name="table_plane" type="plane" size="2 2 0.1" pos="0 0 0" friction="1.1 0.01 0.001" contype="1" conaffinity="1" rgba="0.32 0.36 0.40 1"/>
+<body name="target_item" pos="0 0 0">
+  <freejoint name="uc_ds_R083_01_free"/>
+  <geom name="target_item_vis_0" type="mesh" mesh="uc_ds_R083_01_vis_0" material="uc_ds_R083_01_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_col_0" type="mesh" mesh="uc_ds_R083_01_col_0" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_1" type="mesh" mesh="uc_ds_R083_01_col_1" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_2" type="mesh" mesh="uc_ds_R083_01_col_2" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_3" type="mesh" mesh="uc_ds_R083_01_col_3" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_4" type="mesh" mesh="uc_ds_R083_01_col_4" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_5" type="mesh" mesh="uc_ds_R083_01_col_5" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_col_6" type="mesh" mesh="uc_ds_R083_01_col_6" mass="0.00605" friction="0.78 0.005 0.0005" condim="4" solimp="0.9 0.95 0.001" solref="0.01 1" group="3" rgba="0.6 0.6 0.6 0"/>
+</body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0482_03",
+  "category": "Marshmallow",
+  "title": "A large square campfire marshmallow with a dusty white coating, measuring about 5 cm across and 4 cm tall. Its body i...",
+  "prompt": "A large square campfire marshmallow with a dusty white coating, measuring about 5 cm across and 4 cm tall. Its body is a very soft, airy foam that squashes deeply under a pinch and springs right back. A hand squeezes it between two fingers. It rests upright on one flat face.",
+  "physics_type": "flex_soft",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0482_03_flex",
+  "is_deformable": true,
+  "asset_xml": "<texture name=\"uc_ds2_V0482_03_tex_0\" type=\"2d\" file=\"textures/tex_0_marshmallow_starch_dust_color.png\"/>\n<material name=\"uc_ds2_V0482_03_mat_0_0\" texture=\"uc_ds2_V0482_03_tex_0\" rgba=\"0.955 0.938 0.900 1.000\" specular=\"0.05\" shininess=\"0.05\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0.02700\">\n  <flexcomp name=\"uc_ds2_V0482_03_flex\" type=\"box\" count=\"3 3 3\" spacing=\"0.02498 0.02499 0.02000\" radius=\"0.00400\" dim=\"3\" mass=\"0.0550\" material=\"uc_ds2_V0482_03_mat_0_0\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"1.10 0.01 0.0005\" solref=\"0.018 1.4\" solimp=\"0.90 0.96 0.002\"/>\n    <edge damping=\"0.080\"/>\n    <elasticity young=\"2546.3\" poisson=\"0.350\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.024976500310003757,
+    0.02499449998140335,
+    0.01999999932944775
+  ],
+  "mass_kg": 0.055,
+  "friction_slide": 1.4
+}

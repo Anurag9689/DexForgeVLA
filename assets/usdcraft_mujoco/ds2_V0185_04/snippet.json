@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0185_04",
+  "category": "Cloth Napkin",
+  "title": "A single dinner napkin in mustard washed linen with a fringed edge, 45 by 45 cm. It is soft washed linen with frayed...",
+  "prompt": "A single dinner napkin in mustard washed linen with a fringed edge, 45 by 45 cm. It is soft washed linen with frayed edges on all four sides and no hard parts, and it rests laid flat and open on a table. A hand lifts it by one corner and folds it in half.",
+  "physics_type": "flex_cloth",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0185_04_flex",
+  "is_deformable": true,
+  "asset_xml": "<texture name=\"uc_ds2_V0185_04_tex_0\" type=\"2d\" file=\"textures/tex_0_washed_linen_color.png\"/>\n<material name=\"uc_ds2_V0185_04_mat_0_0\" texture=\"uc_ds2_V0185_04_tex_0\" rgba=\"1.000 1.000 1.000 1.000\" specular=\"0.26\" shininess=\"0.23\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0.00600\">\n  <flexcomp name=\"uc_ds2_V0185_04_flex\" type=\"grid\" count=\"7 7 1\" spacing=\"0.02607 0.02607 0.00800\" radius=\"0.00300\" dim=\"2\" mass=\"0.0686\" material=\"uc_ds2_V0185_04_mat_0_0\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"0.55 0.01 0.0005\" solref=\"0.015 1.2\" solimp=\"0.90 0.96 0.002\"/>\n    <edge damping=\"0.050\"/>\n    <elasticity young=\"4500.0\" poisson=\"0.300\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.07821292014124312,
+    0.07821292275711111,
+    0.003
+  ],
+  "mass_kg": 0.0686,
+  "friction_slide": 0.550000011920929
+}

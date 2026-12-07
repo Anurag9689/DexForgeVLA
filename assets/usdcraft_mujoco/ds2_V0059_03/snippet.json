@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0059_03",
+  "category": "Boxer Brief",
+  "title": "A pair of microfiber boxer briefs about 28 cm tall in navy with a long leg and a wide logo waistband. The smooth stre...",
+  "prompt": "A pair of microfiber boxer briefs about 28 cm tall in navy with a long leg and a wide logo waistband. The smooth stretch knit is soft and flexible, with no hard parts. They rest laid flat and open on a table, and a hand lifts them by the waistband and folds them in half.",
+  "physics_type": "flex_cloth",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0059_03_flex",
+  "is_deformable": true,
+  "asset_xml": "<texture name=\"uc_ds2_V0059_03_tex_0\" type=\"2d\" file=\"textures/tex_0_navy_microfiber_knit_color.png\"/>\n<material name=\"uc_ds2_V0059_03_mat_0_0\" texture=\"uc_ds2_V0059_03_tex_0\" rgba=\"1.000 1.000 1.000 1.000\" specular=\"0.26\" shininess=\"0.23\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0.00600\">\n  <flexcomp name=\"uc_ds2_V0059_03_flex\" type=\"grid\" count=\"7 7 1\" spacing=\"0.03667 0.03130 0.00800\" radius=\"0.00300\" dim=\"2\" mass=\"0.0686\" material=\"uc_ds2_V0059_03_mat_0_0\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"0.45 0.01 0.0005\" solref=\"0.015 1.2\" solimp=\"0.90 0.96 0.002\"/>\n    <edge damping=\"0.050\"/>\n    <elasticity young=\"4500.0\" poisson=\"0.350\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.11,
+    0.09390243683043588,
+    0.003
+  ],
+  "mass_kg": 0.0686,
+  "friction_slide": 0.44999998807907104
+}

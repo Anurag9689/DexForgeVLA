@@ -1,0 +1,128 @@
+<mujoco model="uc_ds_R201_09">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <asset>
+    <mesh name="uc_ds_R201_09_vis_0" file="meshes/vis_carcass_0.obj"/>
+<material name="uc_ds_R201_09_mat_0_0" rgba="0.600 0.380 0.160 1.000" specular="0.40" shininess="0.35"/>
+<mesh name="uc_ds_R201_09_vis_1" file="meshes/vis_carcass_1.obj"/>
+<mesh name="uc_ds_R201_09_vis_2" file="meshes/vis_carcass_2.obj"/>
+<mesh name="uc_ds_R201_09_vis_3" file="meshes/vis_carcass_3.obj"/>
+<mesh name="uc_ds_R201_09_vis_4" file="meshes/vis_carcass_4.obj"/>
+<mesh name="uc_ds_R201_09_vis_5" file="meshes/vis_carcass_5.obj"/>
+<mesh name="uc_ds_R201_09_vis_6" file="meshes/vis_carcass_6.obj"/>
+<mesh name="uc_ds_R201_09_vis_7" file="meshes/vis_carcass_7.obj"/>
+<mesh name="uc_ds_R201_09_vis_8" file="meshes/vis_carcass_8.obj"/>
+<mesh name="uc_ds_R201_09_vis_9" file="meshes/vis_carcass_9.obj"/>
+<mesh name="uc_ds_R201_09_vis_10" file="meshes/vis_carcass_10.obj"/>
+<material name="uc_ds_R201_09_mat_1_10" rgba="0.340 0.250 0.140 1.000" specular="0.51" shininess="0.44"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_0" file="meshes/col_carcass_0.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_1" file="meshes/col_carcass_1.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_2" file="meshes/col_carcass_2.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_3" file="meshes/col_carcass_3.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_4" file="meshes/col_carcass_4.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_5" file="meshes/col_carcass_5.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_6" file="meshes/col_carcass_6.obj"/>
+<mesh name="uc_ds_R201_09_col_carcass_11_7" file="meshes/col_carcass_7.obj"/>
+<mesh name="uc_ds_R201_09_vis_11" file="meshes/vis_lid_11.obj"/>
+<mesh name="uc_ds_R201_09_vis_12" file="meshes/vis_lid_12.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_0" file="meshes/col_lid_0.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_1" file="meshes/col_lid_1.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_2" file="meshes/col_lid_2.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_3" file="meshes/col_lid_3.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_4" file="meshes/col_lid_4.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_5" file="meshes/col_lid_5.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_6" file="meshes/col_lid_6.obj"/>
+<mesh name="uc_ds_R201_09_col_lid_13_7" file="meshes/col_lid_7.obj"/>
+<mesh name="uc_ds_R201_09_vis_13" file="meshes/vis_drawer_13.obj"/>
+<mesh name="uc_ds_R201_09_vis_14" file="meshes/vis_drawer_14.obj"/>
+<mesh name="uc_ds_R201_09_vis_15" file="meshes/vis_drawer_15.obj"/>
+<mesh name="uc_ds_R201_09_vis_16" file="meshes/vis_drawer_16.obj"/>
+<mesh name="uc_ds_R201_09_vis_17" file="meshes/vis_drawer_17.obj"/>
+<mesh name="uc_ds_R201_09_vis_18" file="meshes/vis_drawer_18.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_0" file="meshes/col_drawer_0.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_1" file="meshes/col_drawer_1.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_2" file="meshes/col_drawer_2.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_3" file="meshes/col_drawer_3.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_4" file="meshes/col_drawer_4.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_5" file="meshes/col_drawer_5.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_6" file="meshes/col_drawer_6.obj"/>
+<mesh name="uc_ds_R201_09_col_drawer_19_7" file="meshes/col_drawer_7.obj"/>
+<mesh name="uc_ds_R201_09_vis_19" file="meshes/vis_key_19.obj"/>
+<mesh name="uc_ds_R201_09_vis_20" file="meshes/vis_key_20.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_0" file="meshes/col_key_0.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_1" file="meshes/col_key_1.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_2" file="meshes/col_key_2.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_3" file="meshes/col_key_3.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_4" file="meshes/col_key_4.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_5" file="meshes/col_key_5.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_6" file="meshes/col_key_6.obj"/>
+<mesh name="uc_ds_R201_09_col_key_21_7" file="meshes/col_key_7.obj"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1" diffuse="0.9 0.9 0.9"/>
+    <geom name="table_plane" type="plane" size="2 2 0.1" pos="0 0 0" friction="1.1 0.01 0.001" contype="1" conaffinity="1" rgba="0.32 0.36 0.40 1"/>
+<body name="target_item" pos="0.00000 -0.00178 0.00100" quat="1.00000 0.00000 0.00000 0.00000">
+  <freejoint name="uc_ds_R201_09_free"/>
+  <geom name="target_item_carcass_v_0" type="mesh" mesh="uc_ds_R201_09_vis_0" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_1" type="mesh" mesh="uc_ds_R201_09_vis_1" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_2" type="mesh" mesh="uc_ds_R201_09_vis_2" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_3" type="mesh" mesh="uc_ds_R201_09_vis_3" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_4" type="mesh" mesh="uc_ds_R201_09_vis_4" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_5" type="mesh" mesh="uc_ds_R201_09_vis_5" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_6" type="mesh" mesh="uc_ds_R201_09_vis_6" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_7" type="mesh" mesh="uc_ds_R201_09_vis_7" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_8" type="mesh" mesh="uc_ds_R201_09_vis_8" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_9" type="mesh" mesh="uc_ds_R201_09_vis_9" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_v_10" type="mesh" mesh="uc_ds_R201_09_vis_10" material="uc_ds_R201_09_mat_1_10" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_carcass_c_0" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_0" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_1" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_1" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_2" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_2" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_3" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_3" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_4" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_4" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_5" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_5" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_6" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_6" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <geom name="target_item_carcass_c_7" type="mesh" mesh="uc_ds_R201_09_col_carcass_11_7" mass="0.03577" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <body name="target_item_lid" pos="0.00000 0.04900 0.06300" quat="1.00000 0.00000 0.00000 0.00000">
+    <joint name="uc_ds_R201_09_j_0_lid_hinge" type="hinge" pos="0.00000 0.00000 0.00000" axis="-1.00000 0.00000 0.00000" range="0.0000 1.9199" damping="0.050" armature="0.002"/>
+    <geom name="target_item_lid_v_11" type="mesh" mesh="uc_ds_R201_09_vis_11" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_lid_v_12" type="mesh" mesh="uc_ds_R201_09_vis_12" material="uc_ds_R201_09_mat_1_10" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_lid_c_0" type="mesh" mesh="uc_ds_R201_09_col_lid_13_0" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_1" type="mesh" mesh="uc_ds_R201_09_col_lid_13_1" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_2" type="mesh" mesh="uc_ds_R201_09_col_lid_13_2" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_3" type="mesh" mesh="uc_ds_R201_09_col_lid_13_3" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_4" type="mesh" mesh="uc_ds_R201_09_col_lid_13_4" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_5" type="mesh" mesh="uc_ds_R201_09_col_lid_13_5" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_6" type="mesh" mesh="uc_ds_R201_09_col_lid_13_6" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_lid_c_7" type="mesh" mesh="uc_ds_R201_09_col_lid_13_7" mass="0.01424" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  </body>
+  <body name="target_item_drawer" pos="0.00000 -0.04975 0.01500" quat="1.00000 0.00000 0.00000 0.00000">
+    <joint name="uc_ds_R201_09_j_1_secret_drawer_slide" type="slide" pos="0.00000 0.00000 0.00000" axis="0.00000 -1.00000 0.00000" range="0.0000 0.0700" damping="0.050" armature="0.002"/>
+    <geom name="target_item_drawer_v_13" type="mesh" mesh="uc_ds_R201_09_vis_13" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_v_14" type="mesh" mesh="uc_ds_R201_09_vis_14" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_v_15" type="mesh" mesh="uc_ds_R201_09_vis_15" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_v_16" type="mesh" mesh="uc_ds_R201_09_vis_16" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_v_17" type="mesh" mesh="uc_ds_R201_09_vis_17" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_v_18" type="mesh" mesh="uc_ds_R201_09_vis_18" material="uc_ds_R201_09_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_drawer_c_0" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_0" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_1" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_1" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_2" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_2" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_3" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_3" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_4" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_4" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_5" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_5" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_6" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_6" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_drawer_c_7" type="mesh" mesh="uc_ds_R201_09_col_drawer_19_7" mass="0.00489" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  </body>
+  <body name="target_item_key" pos="0.00000 0.00025 0.01195" quat="1.00000 0.00000 0.00000 0.00000">
+    <geom name="target_item_key_v_19" type="mesh" mesh="uc_ds_R201_09_vis_19" material="uc_ds_R201_09_mat_1_10" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_key_v_20" type="mesh" mesh="uc_ds_R201_09_vis_20" material="uc_ds_R201_09_mat_1_10" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_key_c_0" type="mesh" mesh="uc_ds_R201_09_col_key_21_0" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_1" type="mesh" mesh="uc_ds_R201_09_col_key_21_1" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_2" type="mesh" mesh="uc_ds_R201_09_col_key_21_2" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_3" type="mesh" mesh="uc_ds_R201_09_col_key_21_3" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_4" type="mesh" mesh="uc_ds_R201_09_col_key_21_4" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_5" type="mesh" mesh="uc_ds_R201_09_col_key_21_5" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_6" type="mesh" mesh="uc_ds_R201_09_col_key_21_6" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_key_c_7" type="mesh" mesh="uc_ds_R201_09_col_key_21_7" mass="0.00200" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  </body>
+</body>
+  </worldbody>
+</mujoco>

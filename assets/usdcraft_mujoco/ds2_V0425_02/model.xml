@@ -1,0 +1,17 @@
+<mujoco model="uc_ds2_V0425_02">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <asset>
+    <material name="uc_ds2_V0425_02_mat_0_0" rgba="0.660 0.790 0.900 1.000" specular="0.05" shininess="0.05"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1" diffuse="0.9 0.9 0.9"/>
+    <geom name="table_plane" type="plane" size="2 2 0.1" pos="0 0 0" friction="1.1 0.01 0.001" contype="1" conaffinity="1" rgba="0.32 0.36 0.40 1"/>
+<body name="target_item" pos="0 0 0.02700">
+  <flexcomp name="uc_ds2_V0425_02_flex" type="box" count="4 3 3" spacing="0.03333 0.03000 0.02000" radius="0.00400" dim="3" mass="0.0720" material="uc_ds2_V0425_02_mat_0_0">
+    <contact condim="3" selfcollide="none" friction="1.10 0.01 0.0005" solref="0.018 1.4" solimp="0.90 0.96 0.002"/>
+    <edge damping="0.080"/>
+    <elasticity young="2500.0" poisson="0.350"/>
+  </flexcomp>
+</body>
+  </worldbody>
+</mujoco>

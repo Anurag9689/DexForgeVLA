@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0437_05",
+  "category": "Squishy Toy",
+  "title": "A small squishy toy shaped like a panda bun about 6 cm across with a short cord loop and a metal ring. The foam is so...",
+  "prompt": "A small squishy toy shaped like a panda bun about 6 cm across with a short cord loop and a metal ring. The foam is soft and springy, squashing between fingers and springing back, the cord is a thin flexible strand and the ring is hard metal. A hand squeezes it, and it rests lying flat on its base on a table.",
+  "physics_type": "flex_rod",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0437_05_flex",
+  "is_deformable": true,
+  "asset_xml": "<material name=\"uc_ds2_V0437_05_mat_0_0\" rgba=\"0.970 0.950 0.890 1.000\" specular=\"0.05\" shininess=\"0.05\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0\">\n  <flexcomp name=\"uc_ds2_V0437_05_flex\" type=\"direct\" dim=\"1\" radius=\"0.00350\" mass=\"0.1254\" material=\"uc_ds2_V0437_05_mat_0_0\" point=\"-0.07000 0.00000 0.00550 -0.05833 0.00000 0.00550 -0.04667 0.00000 0.00550 -0.03500 0.00000 0.00550 -0.02333 0.00000 0.00550 -0.01167 0.00000 0.00550 0.00000 0.00000 0.00550 0.01167 0.00000 0.00550 0.02333 0.00000 0.00550 0.03500 0.00000 0.00550 0.04667 0.00000 0.00550 0.05833 0.00000 0.00550 0.07000 0.00000 0.00550\" element=\"0 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 10 10 11 11 12\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"1.40 0.01 0.0005\" solref=\"0.012 1\" solimp=\"0.92 0.98 0.001\"/>\n    <edge stiffness=\"25\" damping=\"0.05\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.02999800071120262,
+    0.028480499982833862,
+    0.03429260182911294
+  ],
+  "mass_kg": 0.12539030986486555,
+  "friction_slide": 1.4
+}

@@ -1,0 +1,93 @@
+<mujoco model="uc_ds_R592_07">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <asset>
+    <mesh name="uc_ds_R592_07_vis_0" file="meshes/vis_tank_0.obj"/>
+<material name="uc_ds_R592_07_mat_0_0" rgba="0.620 0.045 0.045 1.000" specular="0.51" shininess="0.44"/>
+<mesh name="uc_ds_R592_07_vis_1" file="meshes/vis_tank_1.obj"/>
+<texture name="uc_ds_R592_07_tex_0" type="2d" file="textures/tex_0_decal_a3cfbd82e0da9530.png"/>
+<material name="uc_ds_R592_07_mat_1_1" texture="uc_ds_R592_07_tex_0" rgba="1.000 1.000 1.000 1.000" specular="0.11" shininess="0.10"/>
+<mesh name="uc_ds_R592_07_col_tank_2_0" file="meshes/col_tank_0.obj"/>
+<mesh name="uc_ds_R592_07_vis_2" file="meshes/vis_valve_head_2.obj"/>
+<material name="uc_ds_R592_07_mat_2_2" rgba="0.055 0.055 0.062 1.000" specular="0.36" shininess="0.31"/>
+<mesh name="uc_ds_R592_07_vis_3" file="meshes/vis_valve_head_3.obj"/>
+<mesh name="uc_ds_R592_07_vis_4" file="meshes/vis_valve_head_4.obj"/>
+<mesh name="uc_ds_R592_07_vis_5" file="meshes/vis_valve_head_5.obj"/>
+<mesh name="uc_ds_R592_07_vis_6" file="meshes/vis_valve_head_6.obj"/>
+<mesh name="uc_ds_R592_07_vis_7" file="meshes/vis_valve_head_7.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_0" file="meshes/col_valve_head_0.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_1" file="meshes/col_valve_head_1.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_2" file="meshes/col_valve_head_2.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_3" file="meshes/col_valve_head_3.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_4" file="meshes/col_valve_head_4.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_5" file="meshes/col_valve_head_5.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_6" file="meshes/col_valve_head_6.obj"/>
+<mesh name="uc_ds_R592_07_col_valve_head_8_7" file="meshes/col_valve_head_7.obj"/>
+<mesh name="uc_ds_R592_07_vis_8" file="meshes/vis_squeeze_lever_8.obj"/>
+<material name="uc_ds_R592_07_mat_3_8" rgba="0.110 0.115 0.125 1.000" specular="0.45" shininess="0.39"/>
+<mesh name="uc_ds_R592_07_vis_9" file="meshes/vis_squeeze_lever_9.obj"/>
+<mesh name="uc_ds_R592_07_vis_10" file="meshes/vis_squeeze_lever_10.obj"/>
+<mesh name="uc_ds_R592_07_col_squeeze_lever_11_0" file="meshes/col_squeeze_lever_0.obj"/>
+<mesh name="uc_ds_R592_07_col_squeeze_lever_11_1" file="meshes/col_squeeze_lever_1.obj"/>
+<mesh name="uc_ds_R592_07_vis_11" file="meshes/vis_bracket_plate_11.obj"/>
+<material name="uc_ds_R592_07_mat_4_11" rgba="0.085 0.088 0.095 1.000" specular="0.34" shininess="0.29"/>
+<mesh name="uc_ds_R592_07_vis_12" file="meshes/vis_bracket_plate_12.obj"/>
+<mesh name="uc_ds_R592_07_vis_13" file="meshes/vis_bracket_plate_13.obj"/>
+<mesh name="uc_ds_R592_07_vis_14" file="meshes/vis_bracket_plate_14.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_0" file="meshes/col_bracket_plate_0.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_1" file="meshes/col_bracket_plate_1.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_2" file="meshes/col_bracket_plate_2.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_3" file="meshes/col_bracket_plate_3.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_4" file="meshes/col_bracket_plate_4.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_5" file="meshes/col_bracket_plate_5.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_6" file="meshes/col_bracket_plate_6.obj"/>
+<mesh name="uc_ds_R592_07_col_bracket_plate_15_7" file="meshes/col_bracket_plate_7.obj"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1" diffuse="0.9 0.9 0.9"/>
+    <geom name="table_plane" type="plane" size="2 2 0.1" pos="0 0 0" friction="1.1 0.01 0.001" contype="1" conaffinity="1" rgba="0.32 0.36 0.40 1"/>
+<body name="target_item" pos="0.00000 -0.01451 0.00600" quat="1.00000 0.00000 0.00000 0.00000">
+  <freejoint name="uc_ds_R592_07_free"/>
+  <geom name="target_item_tank_v_0" type="mesh" mesh="uc_ds_R592_07_vis_0" material="uc_ds_R592_07_mat_0_0" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_tank_v_1" type="mesh" mesh="uc_ds_R592_07_vis_1" material="uc_ds_R592_07_mat_1_1" contype="0" conaffinity="0" mass="0"/>
+  <geom name="target_item_tank_c_0" type="mesh" mesh="uc_ds_R592_07_col_tank_2_0" mass="0.17986" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  <body name="target_item_valve_head" pos="0.00000 0.00000 0.24300" quat="1.00000 0.00000 0.00000 0.00000">
+    <geom name="target_item_valve_head_v_2" type="mesh" mesh="uc_ds_R592_07_vis_2" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_v_3" type="mesh" mesh="uc_ds_R592_07_vis_3" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_v_4" type="mesh" mesh="uc_ds_R592_07_vis_4" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_v_5" type="mesh" mesh="uc_ds_R592_07_vis_5" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_v_6" type="mesh" mesh="uc_ds_R592_07_vis_6" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_v_7" type="mesh" mesh="uc_ds_R592_07_vis_7" material="uc_ds_R592_07_mat_2_2" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_valve_head_c_0" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_0" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_1" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_1" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_2" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_2" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_3" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_3" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_4" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_4" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_5" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_5" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_6" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_6" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_valve_head_c_7" type="mesh" mesh="uc_ds_R592_07_col_valve_head_8_7" mass="0.00929" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <body name="target_item_squeeze_lever" pos="0.00000 -0.02600 0.05150" quat="1.00000 0.00000 0.00000 0.00000">
+      <joint name="uc_ds_R592_07_j_0_lever_hinge" type="hinge" pos="0.00000 0.00000 0.00000" axis="-1.00000 0.00000 0.00000" range="0.0000 0.2618" damping="0.050" armature="0.002"/>
+      <geom name="target_item_squeeze_lever_v_8" type="mesh" mesh="uc_ds_R592_07_vis_8" material="uc_ds_R592_07_mat_3_8" contype="0" conaffinity="0" mass="0"/>
+      <geom name="target_item_squeeze_lever_v_9" type="mesh" mesh="uc_ds_R592_07_vis_9" material="uc_ds_R592_07_mat_3_8" contype="0" conaffinity="0" mass="0"/>
+      <geom name="target_item_squeeze_lever_v_10" type="mesh" mesh="uc_ds_R592_07_vis_10" material="uc_ds_R592_07_mat_3_8" contype="0" conaffinity="0" mass="0"/>
+      <geom name="target_item_squeeze_lever_c_0" type="mesh" mesh="uc_ds_R592_07_col_squeeze_lever_11_0" mass="0.00990" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+      <geom name="target_item_squeeze_lever_c_1" type="mesh" mesh="uc_ds_R592_07_col_squeeze_lever_11_1" mass="0.00990" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    </body>
+  </body>
+  <body name="target_item_bracket_plate" pos="0.00000 0.00000 -0.00500" quat="1.00000 0.00000 0.00000 0.00000">
+    <geom name="target_item_bracket_plate_v_11" type="mesh" mesh="uc_ds_R592_07_vis_11" material="uc_ds_R592_07_mat_4_11" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_bracket_plate_v_12" type="mesh" mesh="uc_ds_R592_07_vis_12" material="uc_ds_R592_07_mat_4_11" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_bracket_plate_v_13" type="mesh" mesh="uc_ds_R592_07_vis_13" material="uc_ds_R592_07_mat_4_11" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_bracket_plate_v_14" type="mesh" mesh="uc_ds_R592_07_vis_14" material="uc_ds_R592_07_mat_4_11" contype="0" conaffinity="0" mass="0"/>
+    <geom name="target_item_bracket_plate_c_0" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_0" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_1" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_1" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_2" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_2" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_3" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_3" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_4" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_4" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_5" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_5" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_6" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_6" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+    <geom name="target_item_bracket_plate_c_7" type="mesh" mesh="uc_ds_R592_07_col_bracket_plate_15_7" mass="0.02201" friction="0.78 0.005 0.0005" condim="4" group="3" rgba="0.6 0.6 0.6 0"/>
+  </body>
+</body>
+  </worldbody>
+</mujoco>

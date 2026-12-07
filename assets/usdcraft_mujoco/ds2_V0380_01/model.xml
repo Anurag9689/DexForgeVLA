@@ -1,0 +1,17 @@
+<mujoco model="uc_ds2_V0380_01">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <asset>
+    <texture name="uc_ds2_V0380_01_tex_0" type="2d" file="textures/tex_0_cotton_twill_color.png"/>
+<material name="uc_ds2_V0380_01_mat_0_0" texture="uc_ds2_V0380_01_tex_0" rgba="0.900 0.860 0.740 1.000" specular="0.06" shininess="0.05"/>
+  </asset>
+  <worldbody>
+    <light pos="0.3 -0.3 1.5" dir="-0.2 0.2 -1" diffuse="0.9 0.9 0.9"/>
+    <geom name="table_plane" type="plane" size="2 2 0.1" pos="0 0 0" friction="1.1 0.01 0.001" contype="1" conaffinity="1" rgba="0.32 0.36 0.40 1"/>
+<body name="target_item" pos="0 0 0">
+  <flexcomp name="uc_ds2_V0380_01_flex" type="direct" dim="1" radius="0.00800" mass="0.0823" material="uc_ds2_V0380_01_mat_0_0" point="-0.07960 -0.05108 0.02128 -0.03459 -0.05109 0.02129 0.00058 -0.02920 0.01083 0.03366 0.00139 0.01025 0.04649 0.04366 0.01000 0.03347 0.08631 0.01562" element="0 1 1 2 2 3 3 4 4 5">
+    <contact condim="3" selfcollide="none" friction="0.78 0.01 0.0005" solref="0.012 1" solimp="0.92 0.98 0.001"/>
+    <edge stiffness="25" damping="0.05"/>
+  </flexcomp>
+</body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0107_02",
+  "category": "Sun Hat",
+  "title": "A floppy cotton sun hat about 38 cm across with a chin cord. The soft cotton brim droops and flexes, with a thin flex...",
+  "prompt": "A floppy cotton sun hat about 38 cm across with a chin cord. The soft cotton brim droops and flexes, with a thin flexible cord in a plain, realistic, well-made style with neat stitched seams and a clean finish. A hand grasps the brim or crown to lift it, and it rests on a table with the opening facing up.",
+  "physics_type": "flex_rod",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0107_02_flex",
+  "is_deformable": true,
+  "asset_xml": "<texture name=\"uc_ds2_V0107_02_tex_0\" type=\"2d\" file=\"textures/tex_0_unbleached_cotton_color.png\"/>\n<material name=\"uc_ds2_V0107_02_mat_0_0\" texture=\"uc_ds2_V0107_02_tex_0\" rgba=\"0.900 0.870 0.770 1.000\" specular=\"0.06\" shininess=\"0.05\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0\">\n  <flexcomp name=\"uc_ds2_V0107_02_flex\" type=\"direct\" dim=\"1\" radius=\"0.00300\" mass=\"0.1432\" material=\"uc_ds2_V0107_02_mat_0_0\" point=\"0.05023 0.00000 0.04626 -0.05742 0.00000 0.04626 0.05023 0.00000 0.04626 0.04417 0.00000 0.03720 0.03735 0.00000 0.02870 0.02992 0.00000 0.02074 0.02160 0.00000 0.01371 0.01223 0.00000 0.00818 0.00183 -0.00000 0.00500 -0.00902 -0.00000 0.00500 -0.01941 -0.00000 0.00817 -0.02878 -0.00000 0.01370 -0.03710 -0.00000 0.02073 -0.04454 -0.00000 0.02869 -0.05127 -0.00000 0.03727\" element=\"0 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 10 10 11 11 12 12 13 13 14\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"0.60 0.01 0.0005\" solref=\"0.012 1\" solimp=\"0.92 0.98 0.001\"/>\n    <edge stiffness=\"25\" damping=\"0.05\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.12168583125724666,
+    0.12500000097363548,
+    0.039681324216281816
+  ],
+  "mass_kg": 0.14320109287491126,
+  "friction_slide": 0.6000000238418579
+}

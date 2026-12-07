@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0483_04",
+  "category": "Gummy Candy",
+  "title": "A long sour gummy worm in green and orange, coated with sugar, measuring about 18 cm long and 1 cm thick. It is a sof...",
+  "prompt": "A long sour gummy worm in green and orange, coated with sugar, measuring about 18 cm long and 1 cm thick. It is a soft, rubbery strand that bends and droops when held by one end, and the sugar coating sits flat on its surface. A hand lifts it by the middle so both ends hang down. It rests lying in a loose curve on a table.",
+  "physics_type": "flex_rod",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0483_04_flex",
+  "is_deformable": true,
+  "asset_xml": "<material name=\"uc_ds2_V0483_04_mat_0_0\" rgba=\"0.420 0.800 0.160 1.000\" specular=\"0.15\" shininess=\"0.13\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0\">\n  <flexcomp name=\"uc_ds2_V0483_04_flex\" type=\"direct\" dim=\"1\" radius=\"0.00339\" mass=\"0.0640\" material=\"uc_ds2_V0483_04_mat_0_0\" point=\"-0.06146 -0.01626 0.00539 -0.03538 -0.01627 0.00539 -0.01082 -0.00899 0.00539 0.01367 0.00017 0.00539 0.03657 0.01278 0.00539 0.05741 0.02857 0.00539\" element=\"0 1 1 2 2 3 3 4 4 5\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"0.78 0.01 0.0005\" solref=\"0.012 1\" solimp=\"0.92 0.98 0.001\"/>\n    <edge stiffness=\"25\" damping=\"0.05\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.0838026803417064,
+    0.04129588593184559,
+    0.005499737069286642
+  ],
+  "mass_kg": 0.064,
+  "friction_slide": 0.78
+}

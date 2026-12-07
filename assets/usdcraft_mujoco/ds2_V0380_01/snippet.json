@@ -1,0 +1,19 @@
+{
+  "asset_id": "ds2_V0380_01",
+  "category": "Rope Pull Dog Toy",
+  "title": "A knotted cotton rope dog toy about 35 cm long with a large knot at each end and a braided middle. The rope is thick...",
+  "prompt": "A knotted cotton rope dog toy about 35 cm long with a large knot at each end and a braided middle. The rope is thick soft cotton braid that bends and twists freely, and there are no hard parts. A hand grips one end, lifts it and sets it down, and it rests loosely coiled on the floor.",
+  "physics_type": "flex_rod",
+  "target_body_name": "target_item",
+  "flex_name": "uc_ds2_V0380_01_flex",
+  "is_deformable": true,
+  "asset_xml": "<texture name=\"uc_ds2_V0380_01_tex_0\" type=\"2d\" file=\"textures/tex_0_cotton_twill_color.png\"/>\n<material name=\"uc_ds2_V0380_01_mat_0_0\" texture=\"uc_ds2_V0380_01_tex_0\" rgba=\"0.900 0.860 0.740 1.000\" specular=\"0.06\" shininess=\"0.05\"/>",
+  "body_xml": "<body name=\"target_item\" pos=\"0 0 0\">\n  <flexcomp name=\"uc_ds2_V0380_01_flex\" type=\"direct\" dim=\"1\" radius=\"0.00800\" mass=\"0.0823\" material=\"uc_ds2_V0380_01_mat_0_0\" point=\"-0.07960 -0.05108 0.02128 -0.03459 -0.05109 0.02129 0.00058 -0.02920 0.01083 0.03366 0.00139 0.01025 0.04649 0.04366 0.01000 0.03347 0.08631 0.01562\" element=\"0 1 1 2 2 3 3 4 4 5\">\n    <contact condim=\"3\" selfcollide=\"none\" friction=\"0.78 0.01 0.0005\" solref=\"0.012 1\" solimp=\"0.92 0.98 0.001\"/>\n    <edge stiffness=\"25\" damping=\"0.05\"/>\n  </flexcomp>\n</body>",
+  "obb_half": [
+    0.09131234426659647,
+    0.10521254710093719,
+    0.02386824778316552
+  ],
+  "mass_kg": 0.08227920117974283,
+  "friction_slide": 0.78
+}
