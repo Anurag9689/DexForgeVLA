@@ -1,0 +1,129 @@
+defaults:
+  - _self_
+  - task: procedural_grasp
+
+name: train_procedural_rtx3050
+_target_: controller.workspace.train_dexgraspvla_controller_workspace.TrainDexGraspVLAControllerWorkspace
+
+task_name: ${task.name}
+shape_meta: ${task.shape_meta}
+exp_name: "rtx3050_finetune"
+
+n_action_steps: 64
+n_obs_steps: 1
+n_latency_steps: 0
+dataset_obs_steps: ${n_obs_steps}
+past_action_visible: False
+keypoint_visible_rate: 1.0
+obs_as_cond: True
+
+policy:
+  _target_: controller.policy.dexgraspvla_controller.DexGraspVLAController
+  shape_meta: ${shape_meta}
+
+  noise_scheduler:
+    _target_: diffusers.DDIMScheduler
+    num_train_timesteps: 50
+    beta_start: 0.0001
+    beta_end: 0.02
+    beta_schedule: squaredcos_cap_v2
+    clip_sample: True
+    set_alpha_to_one: True
+    steps_offset: 0
+    prediction_type: epsilon
+
+  obs_encoder:
+    _target_: controller.model.vision.obs_encoder.ObsEncoder
+    shape_meta: ${shape_meta}
+    model_config:
+      head:
+        model_type: dinov2_vitb14
+        local_weights_path: null
+      wrist:
+        model_type: dinov2_vitl14
+        local_weights_path: null
+
+  num_inference_steps: 16
+  n_layer: 12
+  n_head: 8
+  p_drop_attn: 0.1
+  use_attn_mask: False
+  gradient_checkpointing: True
+  start_ckpt_path: "checkpoints/dexgraspvla-controller-20250320-opensource/dexgraspvla-controller-20250320.ckpt"
+
+ema:
+  _target_: controller.model.diffusion.ema_model.EMAModel
+  update_after_step: 0
+  inv_gamma: 1.0
+  power: 0.75
+  min_value: 0.0
+  max_value: 0.9999
+
+dataloader:
+  batch_size: 1
+  num_workers: 2
+  shuffle: True
+  pin_memory: True
+  persistent_workers: False
+
+val_dataloader:
+  batch_size: 1
+  num_workers: 2
+  shuffle: False
+  pin_memory: True
+  persistent_workers: False
+
+optimizer:
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  betas: [0.95, 0.999]
+
+training:
+  device: "cuda:0"
+  seed: 42
+  debug: False
+  resume: False
+  lr_scheduler: cosine
+  lr_warmup_steps: 200
+  num_epochs: 20
+  gradient_accumulate_every: 32
+  use_ema: False
+  rollout_every: 20
+  checkpoint_every: 2
+  val_every: 2
+  sample_every: 2
+  gen_attn_map: False
+  max_train_steps: null
+  max_val_steps: null
+  tqdm_interval_sec: 1.0
+
+logging:
+  project: train_dexgraspvla_controller
+  resume: False
+  mode: offline
+  name: ${now:%Y.%m.%d-%H.%M}_${name}_${task_name}
+  tags: ["${name}", "${task_name}", "${exp_name}"]
+  id: null
+  group: null
+
+checkpoint:
+  topk:
+    monitor_key: train_loss
+    mode: min
+    k: 3
+    format_str: 'epoch={epoch:04d}-train_loss={train_loss:.4f}.ckpt'
+  save_last_ckpt: True
+  save_last_snapshot: False
+
+multi_run:
+  run_dir: data/outputs/${now:%Y.%m.%d}/${now:%H.%M}_${name}_${task_name}
+  wandb_name_base: ${now:%Y.%m.%d-%H.%M}_${name}_${task_name}
+
+hydra:
+  job:
+    override_dirname: ${name}
+  run:
+    dir: data/outputs/${now:%Y.%m.%d}/${now:%H.%M}_${name}_${task_name}
+  sweep:
+    dir: data/outputs/${now:%Y.%m.%d}/${now:%H.%M}_${name}_${task_name}
+    subdir: ${hydra.job.num}

@@ -1,0 +1,157 @@
+# ==============================================================================
+# DexGraspVLA Studio — .gitignore
+# Keeps the public repository clean, lightweight, and free of experiment dumps,
+# multi-GB datasets/checkpoints, rollout videos, local backups, and secrets.
+# ==============================================================================
+
+# --- Datasets, Checkpoints & Large Model Weights ---
+data/
+data_local/
+*.h5
+*.hdf5
+*.zarr/
+weights/
+models/
+*.ckpt
+*.pth
+*.safetensors
+*.onnx
+
+# Ignore all training checkpoints (5+ GB) EXCEPT the tiny (~880 KB) production
+# EGGROLL tactile reflex checkpoint so the studio works out of the box.
+checkpoints/*
+!checkpoints/download_checkpoint.txt
+!checkpoints/eggroll_tactile_engine.pt
+!checkpoints/eggroll_tactile_metrics.json
+
+# --- Experiment Outputs, Logs, Diagnostics & Media Rollouts ---
+logs/
+*.log
+MUJOCO_LOG.TXT
+MJDATA.TXT
+mjmodel.mjb
+outputs/
+outputs_colab/
+results/
+wandb/
+_wandb/
+screenshots/
+evolution/hard_cases/
+
+# Keep evaluation scripts & compact JSON benchmarks, ignore generated media/runs
+evaluation/stress_runs/
+evaluation/gui_rollouts/
+evaluation/tinytact_a100/
+evaluation/colab_attention/
+evaluation/colab_plots/
+evaluation/colab_videos/
+evaluation/attention_visualizations/
+evaluation/plots/
+evaluation/videos/
+evaluation/eval_results.json
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.gif
+
+# --- External / Large Asset Packs (cloned or downloaded separately) ---
+3d_models/
+mujoco_menagerie/
+sam2_repo/
+cutie/
+PromptDA/
+extra_files/
+
+# --- Local Backups, Packaging Archives & Scratch Files ---
+backups/
+dexgraspvla_code/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.bak_*
+*.orig
+*.tmp
+dir_tree.txt
+tmp_tree.txt
+bin
+fuse.cfg
+*.ai
+
+# --- Secrets, Credentials & Local Environment ---
+.env
+.env.*
+*.pem
+*.key
+ray/auth.json
+
+# --- OS & Editor Metadata ---
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Python Bytecode, Packaging & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+__pypackages__/
+.python-version
+
+# --- Testing, Linting & Coverage ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.ruff_cache/
+
+# --- Notebooks, Docs & Future Web Frontend Build Artifacts ---
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+docs/_build/
+/site
+target/
+node_modules/
+.next/

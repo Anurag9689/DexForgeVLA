@@ -1,0 +1,16 @@
+# Pinned A100 runtime dependencies compatible with Deep Learning on Linux VM (Python 3.12 + CUDA PyTorch)
+mujoco==3.17.0
+mujoco-warp==3.17.0
+warp-lang==1.19.0
+numpy>=1.26.0
+scipy>=1.11.4
+pyyaml>=6.0.1
+opencv-python-headless>=4.8.0
+zstandard>=0.22.0
+pandas>=2.0.0
+tqdm>=4.66.0
+h5py>=3.10.0
+usd-core>=24.11
+trimesh>=4.0.0
+coacd>=1.0.0
+huggingface_hub>=0.24.0
