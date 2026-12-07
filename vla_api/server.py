@@ -2,7 +2,7 @@
 Zero-dependency HTTP/JSON server hosting any `BaseVLAPolicy` over the network.
 
 Run your VLA model inside its own Python/CUDA/JAX environment (OpenVLA, Octo, Pi0,
-SmolVLA, TinyTactVLA, etc.) and let DexGraspVLA Studio connect over localhost or LAN:
+SmolVLA, TinyTactVLA, etc.) and let DexForgeVLA connect over localhost or LAN:
 
     python -m vla_api.server --policy my_vla_module:MyVLA --host 0.0.0.0 --port 8000
 """
@@ -138,7 +138,7 @@ class VLAPolicyServer:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Serve a DexGraspVLA-compatible VLA policy over HTTP/JSON")
+    parser = argparse.ArgumentParser(description="Serve a DexForgeVLA-compatible VLA policy over HTTP/JSON")
     parser.add_argument(
         "--policy",
         type=str,

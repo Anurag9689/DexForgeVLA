@@ -1,5 +1,5 @@
 # ==============================================================================
-# DexGraspVLA Studio — Desktop & Simulation Requirements (Python 3.10 / 3.11)
+# DexForgeVLA — Desktop & Simulation Requirements (Python 3.10 / 3.11)
 # Install PyTorch first for your CUDA/CPU platform (https://pytorch.org/get-started/locally/)
 # ==============================================================================
 

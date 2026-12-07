@@ -1,9 +1,9 @@
 """
-Canonical observation, action, and rollout schemas for the DexGraspVLA Policy API Kit.
+Canonical observation, action, and rollout schemas for the DexForgeVLA Policy API Kit.
 
 Designed with minimal dependencies (Python stdlib + NumPy, optional Pillow for PNG/JPEG
 wire compression) so external VLA models running in completely separate Python/CUDA/JAX
-environments can communicate seamlessly with DexGraspVLA Studio over HTTP/JSON or in-process.
+environments can communicate seamlessly with DexForgeVLA over HTTP/JSON or in-process.
 """
 from __future__ import annotations
 
@@ -126,7 +126,7 @@ def decode_float_array(val: Any) -> Optional[np.ndarray]:
 @dataclass
 class ObservationPacket:
     """
-    Standardized multi-modal observation sent from DexGraspVLA Studio to any VLA policy.
+    Standardized multi-modal observation sent from DexForgeVLA to any VLA policy.
 
     Joint / Actuator Order:
       - `qpos_28d[0:7]`   : Franka Emika Panda 7-DoF arm joints (rad)
@@ -296,7 +296,7 @@ class ActionChunk:
 
 @dataclass
 class RolloutResult:
-    """Structured telemetry returned after evaluating a VLA policy in DexGraspVLA Studio."""
+    """Structured telemetry returned after evaluating a VLA policy in DexForgeVLA."""
 
     success: bool
     lift_cm: float

@@ -2,7 +2,7 @@
 Pluggable VLA policy abstractions, registry, built-in adapters, and HTTP remote client.
 
 Implement `BaseVLAPolicy` (just `reset()` and `predict()`) to connect any custom PyTorch,
-JAX, ONNX, OpenVLA, Octo, Pi0, or TinyTactVLA model to DexGraspVLA Studio.
+JAX, ONNX, OpenVLA, Octo, Pi0, or TinyTactVLA model to DexForgeVLA.
 """
 from __future__ import annotations
 
@@ -109,7 +109,7 @@ class CallableVLAPolicy(BaseVLAPolicy):
 @register_vla_policy("remote_http")
 class RemoteHTTPVLAPolicy(BaseVLAPolicy):
     """
-    Zero-dependency HTTP/JSON client that connects DexGraspVLA Studio to a VLA policy
+    Zero-dependency HTTP/JSON client that connects DexForgeVLA to a VLA policy
     running in another virtualenv, Docker container, or remote GPU server (`VLAPolicyServer`).
     """
 

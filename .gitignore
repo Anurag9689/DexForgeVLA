@@ -1,5 +1,5 @@
 # ==============================================================================
-# DexGraspVLA Studio — .gitignore
+# DexForgeVLA — .gitignore
 # Keeps the public repository clean, lightweight, and free of experiment dumps,
 # multi-GB datasets/checkpoints, rollout videos, local backups, and secrets.
 # ==============================================================================

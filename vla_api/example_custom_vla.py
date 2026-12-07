@@ -1,6 +1,6 @@
 """
 Minimal reference example showing how to connect ANY custom VLA model
-to DexGraspVLA Studio using the `vla_api` Policy API Kit.
+to DexForgeVLA using the `vla_api` Policy API Kit.
 
 Run locally:
     python -m vla_api.example_custom_vla
@@ -23,7 +23,7 @@ from vla_api import (
 class ExampleReachAndCloseVLA(BaseVLAPolicy):
     """
     Template showing the two methods (`reset`, `predict`) required to plug your own
-    PyTorch / JAX / ONNX / OpenVLA / Octo / Pi0 policy into DexGraspVLA Studio.
+    PyTorch / JAX / ONNX / OpenVLA / Octo / Pi0 policy into DexForgeVLA.
     """
 
     name = "example_reach_close"

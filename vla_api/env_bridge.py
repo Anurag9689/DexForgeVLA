@@ -1,6 +1,6 @@
 """
 Simulation Bridge & Closed-Loop Rollout Runner for connecting any `BaseVLAPolicy`
-to DexGraspVLA Studio (`PhysicsGraspStudio`) or a standalone `MuJoCoInterface`.
+to DexForgeVLA (`PhysicsGraspStudio`) or a standalone `MuJoCoInterface`.
 
 Features:
   - Unified 28-DoF / 25-DoF / 13-DoF action-space adapter (absolute or delta)
@@ -291,7 +291,7 @@ def run_vla_rollout(
     save_video_path: Optional[str] = None,
 ) -> RolloutResult:
     """
-    Executes a full closed-loop rollout of any `BaseVLAPolicy` inside DexGraspVLA Studio.
+    Executes a full closed-loop rollout of any `BaseVLAPolicy` inside DexForgeVLA.
     Supports single-step policies and receding-horizon action-chunking VLAs transparently.
     """
     t_start = time.perf_counter()
@@ -390,3 +390,6 @@ def _write_rollout_video(path: str, frames: List[np.ndarray], fps: int = 20) -> 
             vw.write(cv2.cvtColor(fr, cv2.COLOR_RGB2BGR))
     finally:
         vw.release()
+
+
+DexForgeEnvBridge = DexGraspEnvBridge

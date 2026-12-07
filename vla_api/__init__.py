@@ -1,8 +1,8 @@
 """
-DexGraspVLA Policy API Kit (`vla_api`).
+DexForgeVLA Policy API Kit (`vla_api`).
 
 Connect any external Vision-Language-Action (VLA) model — in-process via Python or
-out-of-process over HTTP/JSON — to DexGraspVLA Studio's 28-DoF Franka + Shadow Hand +
+out-of-process over HTTP/JSON — to DexForgeVLA's 28-DoF Franka + Shadow Hand +
 Active Head Gimbal simulation, 28-zone tactile suite, and 46-asset USDCraft workbench.
 """
 
@@ -51,7 +51,7 @@ __all__ = [
 
 def __getattr__(name: str):
     """Lazy-load MuJoCo-dependent bridge classes so lightweight VLA servers need zero MuJoCo install."""
-    if name in ("DexGraspEnvBridge", "run_vla_rollout"):
+    if name in ("DexForgeEnvBridge", "DexGraspEnvBridge", "run_vla_rollout"):
         from vla_api import env_bridge
 
         return getattr(env_bridge, name)

@@ -12,7 +12,21 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-![DexGraspVLA Studio — 25-DoF Direct Joint Control, N-Keyframe Sequencer & Human Grasp Imitation](assets/docs/desktop_snap_keyframes_joints_1280x720.png)
+![DexForgeVLA — 25-DoF Direct Joint Control, N-Keyframe Sequencer & Human Grasp Imitation](assets/docs/desktop_snap_keyframes_joints_1280x720.png)
+
+---
+
+## Philosophy & Mission: Simulation Freedom → Real-World Constraints
+
+> **Our goal is simple:** harness **simulation's total freedom and controllability** to train robots that succeed under the **real world's constrained, noisy, and limited control** over their surroundings.
+
+In simulation, we have superpowers the physical world denies us: omniscient 3D geometry & signed-distance fields, 28-zone tactile feedback, free-orbit human teaching via N-keyframes, arbitrary mass/friction/pose overrides, and instant resets across rigid, cloth, cable, soft, and articulated objects. In the real world, a robot gets limited camera viewpoints, partial observability, imperfect friction, and zero undo buttons.
+
+**DexForgeVLA** bridges that gap by serving as:
+1. **An easy, pluggable simulation environment (`vla_api/`)** where anyone can connect external VLA models in minutes (Python SDK or zero-dependency HTTP/JSON), and
+2. **A grounded imitation-learning forge** (human N-keyframes + cross-object affordance transfer + DemoGen + active gaze + tactile distillation).
+
+> **Honest Note on `v1.0.0`:** This is our **very first public release**. It is **not yet finished or "good enough" production software** — plenty of hard engineering remains (deformable cloth & articulated grasping reliability, scaling 28-DoF visuomotor imitation across all 46 assets, GPU/WebAssembly packaging, sim-to-real hardware bridges, and UX polish). We are shipping `v1.0.0` openly today while **constantly executing to improve it** so researchers, roboticists, and open-source contributors can build this vision together.
 
 ---
 
@@ -23,7 +37,7 @@
 - **18-DoF Shadow Dexterous Hand** with viscoelastic silicone fingertip contacts & **28 volumetric `<touch>` zones** + **6-DoF wrist force/torque**
 - **3-DoF Active `1280×720` Head Camera Gimbal** (`Z → Y → X` pan/tilt/roll) + **`640×480` Wrist Camera**
 
-Engineered to run comfortably on a single consumer laptop (**4 GiB VRAM GPU or CPU fallback**) with **zero Isaac Sim dependency**, DexGraspVLA Studio combines geometry-aware grasp synthesis, evolved closed-loop tactile reflexes, deformable/articulated multi-physics objects, human-like N-keyframe imitation, and a **zero-dependency VLA Policy API Kit (`vla_api`)** so you can plug in **any external Vision-Language-Action (VLA) model** (OpenVLA, Octo, π0, SmolVLA, GR00T, TinyTactVLA, or custom PyTorch/JAX/ONNX policies) in minutes.
+Engineered to run comfortably on a single consumer laptop (**4 GiB VRAM GPU or CPU fallback**) with **zero Isaac Sim dependency**, **DexForgeVLA** combines geometry-aware grasp synthesis, evolved closed-loop tactile reflexes, deformable/articulated multi-physics objects, human-like N-keyframe imitation, and a **zero-dependency VLA Policy API Kit (`vla_api`)** so you can plug in **any external Vision-Language-Action (VLA) model** (OpenVLA, Octo, π0, SmolVLA, GR00T, TinyTactVLA, or custom PyTorch/JAX/ONNX policies) in minutes.
 
 ```mermaid
 flowchart TD
@@ -136,7 +150,7 @@ conda activate dex
 # Install PyTorch for your CUDA/CPU platform first (example for CUDA 12.1):
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
 
-# Install DexGraspVLA Studio dependencies:
+# Install DexForgeVLA dependencies:
 pip install -r requirements_studio.txt
 
 # Optional (NVIDIA GPU): GPU-accelerated MuJoCo-Warp micro-sim verification
@@ -162,7 +176,7 @@ curl -L -o models/hand_landmarker.task \
   https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task
 ```
 
-### 3. Run DexGraspVLA Studio
+### 3. Run DexForgeVLA
 
 ```bash
 # Launch the Native PySide6 Desktop Studio (recommended)
@@ -193,7 +207,7 @@ python -m unittest tests/test_vla_api.py tests/test_human_grasp_snapshot_studio.
 
 ## Connect Your Own VLA (Policy API Kit)
 
-The **`vla_api/`** package provides a clean, zero-extra-dependency SDK and HTTP/JSON bridge so **any external VLA** (OpenVLA, Octo, π0, SmolVLA, GR00T, TinyTactVLA, or your own PyTorch/JAX/ONNX model) can control DexGraspVLA Studio's 28-DoF robot and 46-asset workbench — **even if your VLA runs in a completely different conda environment or on a remote GPU server without MuJoCo installed.**
+The **`vla_api/`** package provides a clean, zero-extra-dependency SDK and HTTP/JSON bridge so **any external VLA** (OpenVLA, Octo, π0, SmolVLA, GR00T, TinyTactVLA, or your own PyTorch/JAX/ONNX model) can control **DexForgeVLA's** 28-DoF robot and 46-asset workbench — **even if your VLA runs in a completely different conda environment or on a remote GPU server without MuJoCo installed.**
 
 ### Standardized Observation & Action Contract
 
@@ -267,7 +281,7 @@ Host your VLA model (e.g., OpenVLA, Octo, π0, SmolVLA, or a remote A100 server)
 python -m vla_api.server --policy vla_api.example_custom_vla:ExampleReachAndCloseVLA --host 0.0.0.0 --port 8000
 ```
 
-**Terminal 2 — Inside DexGraspVLA Studio (`dex` environment):**
+**Terminal 2 — Inside DexForgeVLA (`dex` environment):**
 
 ```bash
 # Evaluate your remote VLA on any procedural or USDCraft object from the CLI
@@ -365,9 +379,22 @@ Want to run **DexForgeVLA** with zero Python or Conda setup? Standalone bundles 
 
 ---
 
+## What We Need to Improve & Contributing
+
+`v1.0.0` is an early foundation — here is where we are actively executing and where **contributors are warmly welcome**:
+- **Deformable & Articulated Reliability:** Pushing `flex_cloth` (`45.5%`) and `articulated` hinged tools (`40.0%`) toward `85%+` via tactile table-sliding pinches and handle-locking policies.
+- **Large-Scale Imitation Learning:** Expanding `TinyTactVLA v2` (28-DoF) + DemoGen datasets across all 46 USDCraft assets and adding richer domain randomization for sim-to-real transfer.
+- **Pluggable VLA Ecosystem:** Adding ready-made adapter examples for OpenVLA, Octo, π0, SmolVLA, and GR00T via `vla_api/`.
+- **Browser & Desktop Polish:** Shipping a native WebAssembly (`mujoco_wasm` + ONNX EGGROLL) web sandbox, GPU-enabled desktop installers, and smoother UI ergonomics.
+- **Real-Robot Bridges:** Validating policies trained under DexForgeVLA's simulation freedom on real constrained hardware arms & tactile hands.
+
+Issues, PRs, new object packs, VLA adapters, and failure reports are all encouraged — open an issue or PR at [github.com/Anurag9689/DexForgeVLA](https://github.com/Anurag9689/DexForgeVLA).
+
+---
+
 ## Acknowledgements & Citation
 
-DexGraspVLA Studio extends and builds upon [Psi-Robot/DexGraspVLA](https://github.com/Psi-Robot/DexGraspVLA) alongside [MuJoCo](https://mujoco.org/), [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie), [USDCraft](https://usdcraft.github.io/), [Diffusion Policy](https://github.com/real-stanford/diffusion_policy), and [MediaPipe](https://developers.google.com/mediapipe).
+**DexForgeVLA** extends and builds upon [Psi-Robot/DexGraspVLA](https://github.com/Psi-Robot/DexGraspVLA) alongside [MuJoCo](https://mujoco.org/), [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie), [USDCraft](https://usdcraft.github.io/), [Diffusion Policy](https://github.com/real-stanford/diffusion_policy), and [MediaPipe](https://developers.google.com/mediapipe).
 
 ```bibtex
 @misc{zhong2025dexgraspvla,

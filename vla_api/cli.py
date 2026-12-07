@@ -1,5 +1,5 @@
 """
-Command-line closed-loop VLA evaluator for DexGraspVLA Studio.
+Command-line closed-loop VLA evaluator for DexForgeVLA.
 
 Examples:
   # 1. Smoke-test with built-in zero-delta HoldPosePolicy
@@ -26,7 +26,7 @@ from vla_api.policy import load_vla_policy
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate any local or remote HTTP VLA policy in DexGraspVLA Studio")
+    parser = argparse.ArgumentParser(description="Evaluate any local or remote HTTP VLA policy in DexForgeVLA")
     parser.add_argument(
         "--policy",
         type=str,

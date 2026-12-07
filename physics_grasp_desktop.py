@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Integrated Native Desktop Studio GUI (PySide6 Qt 6 + Embedded HD Live MuJoCo 3D Viewport)
-for DexGraspVLA's Physics-Driven Graspability & Manipulation Synthesizer.
+for DexForgeVLA's Physics-Driven Graspability & Manipulation Synthesizer.
 
 Launch:
   /home/anurag/miniconda3/envs/dex/bin/python physics_grasp_desktop.py
@@ -981,7 +981,7 @@ class PhysicsGraspDesktopWindow(QMainWindow):
         self._log_cursor = 0
         self._log_min_floor_seq = 0
 
-        self.setWindowTitle("DexGraspVLA  •  Vector-Field Grabability & Manipulation Studio")
+        self.setWindowTitle("DexForgeVLA  •  Vector-Field Grabability & Manipulation Studio")
         screen = QApplication.primaryScreen()
         if screen is not None:
             avail = screen.availableGeometry()
@@ -1102,7 +1102,7 @@ class PhysicsGraspDesktopWindow(QMainWindow):
         hdr_row1.setContentsMargins(0, 0, 0, 0)
         hdr_row1.setSpacing(8)
 
-        brand = QLabel("DexGraspVLA Studio")
+        brand = QLabel("DexForgeVLA")
         brand.setObjectName("BrandTitle")
         hdr_row1.addWidget(brand)
 
@@ -5125,7 +5125,7 @@ def launch_desktop_gui(shape: str = "dumbbell", seed: int = 42, clutter: int = 1
         win = PhysicsGraspDesktopWindow(studio, init_state, start_timers=True)
         win.show()
         print("\n============================================================")
-        print("  DexGraspVLA Integrated Physics Grasp Studio Ready (Qt 6)")
+        print("  DexForgeVLA Integrated Physics Grasp Studio Ready (Qt 6)")
         print("  Controls: LMB Orbit | RMB Pan | Scroll Zoom | Dbl-Click Focus")
         print("============================================================\n")
         app.exec()
@@ -5134,7 +5134,7 @@ def launch_desktop_gui(shape: str = "dumbbell", seed: int = 42, clutter: int = 1
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="DexGraspVLA Integrated PySide6 Physics Grasp Studio")
+    parser = argparse.ArgumentParser(description="DexForgeVLA Integrated PySide6 Physics Grasp Studio")
     parser.add_argument("--shape", type=str, default="dumbbell")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--clutter", type=int, default=1)

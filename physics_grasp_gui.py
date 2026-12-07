@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Interactive Physics-Driven Grasp & Manipulation Studio GUI for DexGraspVLA.
+Interactive Physics-Driven Grasp & Manipulation Studio GUI for DexForgeVLA.
 
 Experiment live in MuJoCo + Gradio 6 (and optional native 3D passive viewer) with:
   - 17 Procedural & Triangle-Mesh Objects (`dumbbell`, `mug`, `bottle`, `t_tool`,
@@ -6697,7 +6697,7 @@ def build_gradio_app(studio: PhysicsGraspStudio, init_state: Dict[str, object]):
     .status-banner { font-family: monospace; font-size: 0.90rem; }
     """
 
-    with gr.Blocks(title="DexGraspVLA — Physics Grasp & Manipulation Studio") as demo:
+    with gr.Blocks(title="DexForgeVLA — Physics Grasp & Manipulation Studio") as demo:
         gr.Markdown(
             """
             # 🦾 Physics-Driven Graspability & Manipulation Studio
@@ -7088,7 +7088,7 @@ def main() -> None:
             init_state = studio.spawn_scene(shape_choice="dumbbell", seed=42, num_clutter=1)
             demo, custom_css = build_gradio_app(studio, init_state)
             print("\n============================================================")
-            print("  DexGraspVLA Physics Grasp & Manipulation Studio (Web Mode)")
+            print("  DexForgeVLA Physics Grasp & Manipulation Studio (Web Mode)")
             print(f"  Web Studio GUI : http://127.0.0.1:{args.port}")
             print(f"  Native 3D View : {'ENABLED' if args.viewer else 'Disabled (pass --viewer to enable)'}")
             print("============================================================\n")

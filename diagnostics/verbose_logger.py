@@ -1,5 +1,5 @@
 """
-Unified Verbose Diagnostic & Anomaly Logging Framework for DexGraspVLA.
+Unified Verbose Diagnostic & Anomaly Logging Framework for DexForgeVLA.
 
 Pure Python standard-library implementation (zero ML/torch/mujoco/evolution imports)
 safe to use across `tactile/`, `grabability/`, `evolution/`, `physics_grasp_gui.py`,
@@ -501,7 +501,7 @@ def init_logging(
         mgr.emit(
             "session",
             "session_start",
-            f"Initialized DexGraspVLA diagnostic logging ({mgr.app_name})",
+            f"Initialized DexForgeVLA diagnostic logging ({mgr.app_name})",
             level=logging.INFO,
             context={
                 "log_path": str(mgr.log_path),

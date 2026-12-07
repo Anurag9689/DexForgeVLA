@@ -1,5 +1,5 @@
 """
-Unit and live MuJoCo integration tests for the DexGraspVLA Policy API Kit (`vla_api`).
+Unit and live MuJoCo integration tests for the DexForgeVLA Policy API Kit (`vla_api`).
 """
 import os
 import unittest
