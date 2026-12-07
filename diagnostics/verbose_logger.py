@@ -30,7 +30,7 @@ import warnings
 
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_LOG_ROOT = str(_REPO_ROOT / "logs")
+DEFAULT_LOG_ROOT = os.environ.get("DEXFORGEVLA_LOG_DIR") or str(_REPO_ROOT / "logs")
 DEFAULT_MAX_LOG_SESSIONS = 30
 
 

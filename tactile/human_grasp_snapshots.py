@@ -32,7 +32,9 @@ from teleop.retargeting import ShadowHandRetargeter
 
 
 _REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_SNAPSHOT_DIR = os.path.join(_REPO_ROOT, "assets", "human_grasp_snapshots")
+DEFAULT_SNAPSHOT_DIR = os.environ.get("DEXFORGEVLA_SNAPSHOT_DIR") or os.path.join(
+    _REPO_ROOT, "assets", "human_grasp_snapshots"
+)
 
 ARCHETYPE_NAMES: Tuple[str, ...] = (
     "precision_pinch",

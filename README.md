@@ -339,9 +339,26 @@ DexForgeVLA/
 
 ---
 
+## Standalone Desktop Executables (Windows, Linux & macOS)
+
+Want to run **DexForgeVLA** with zero Python or Conda setup? Standalone bundles include MuJoCo, PySide6, the Franka + Shadow Hand + D435i robot meshes, all 46 USDCraft multi-physics assets, the production EGGROLL tactile reflex checkpoint, and the built-in VLA Policy API Kit:
+
+- **Pre-built Downloads:** Grab the latest archive from **[GitHub Releases](https://github.com/Anurag9689/DexForgeVLA/releases)**:
+  - **Windows (x64):** `DexForgeVLA-windows-x64.zip` → extract and double-click `DexForgeVLA.exe`
+  - **Linux (x64):** `DexForgeVLA-linux-x64.tar.gz` → extract and run `./DexForgeVLA/DexForgeVLA`
+  - **macOS (Apple Silicon):** `DexForgeVLA-macos-arm64.zip` → extract and open `DexForgeVLA.app`
+- **Build Locally on Any OS:**
+  ```bash
+  pip install pyinstaller
+  python packaging/build_desktop.py
+  ```
+- **Automated Cross-Platform Release CI:** Pushing any version tag (e.g. `git tag v1.0.0 && git push origin v1.0.0`) or manually triggering **Actions → Build Desktop Binaries** compiles, self-tests (`--self-test`), and publishes all three OS binaries automatically via [.github/workflows/build-desktop-binaries.yml](.github/workflows/build-desktop-binaries.yml).
+
+---
+
 ## Roadmap
 
-- [ ] **Standalone Cross-Platform Desktop Binaries** — One-click bundled executables for **Windows, Linux, and macOS** (PyInstaller + GitHub Actions release pipeline).
+- [x] **Standalone Cross-Platform Desktop Binaries** — Bundled executables & automated GitHub Actions release pipeline for **Windows, Linux, and macOS** (`desktop_launcher.py`, `packaging/dexforgevla.spec`).
 - [ ] **Native Web Studio (`mujoco_wasm` + React/Dockview)** — Browser-native 60 FPS WebGL studio with serverless WASM + ONNX EGGROLL sandbox mode and optional FastAPI WebSocket full-engine backend.
 - [ ] **Large-Scale `TinyTactVLA v2` 28-DoF Training** — Scaling active-gaze visuotactile policies across all 46 USDCraft rigid, soft, cloth, rod, and articulated assets.
 - [ ] **Monocular Video → Automatic `★ Ideal Grasp` Keyframe Extraction** — Auto-extracting human N-keyframes directly from smartphone videos.

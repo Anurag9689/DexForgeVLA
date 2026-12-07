@@ -18,7 +18,10 @@ from collections import deque
 from dataclasses import asdict, dataclass
 from typing import Dict, List, Optional, Sequence, Tuple
 
-import coacd
+try:
+    import coacd
+except ImportError:
+    coacd = None  # Optional: only needed when compiling new raw USD meshes offline
 import numpy as np
 import trimesh
 from scipy.spatial.transform import Rotation

@@ -18,8 +18,9 @@ Usage:
 """
 
 import os
+import sys
 
-if "MUJOCO_GL" not in os.environ:
+if sys.platform.startswith("linux") and "MUJOCO_GL" not in os.environ:
     os.environ["MUJOCO_GL"] = "egl"
 os.environ.setdefault("CUDA_CACHE_DISABLE", "0")
 os.environ.setdefault("CUDA_CACHE_MAXSIZE", "2147483648")
@@ -136,11 +137,13 @@ from training.procedural_scene_injector import ProceduralSceneInjector
 
 
 DEFAULT_XML = os.path.join(os.path.dirname(os.path.abspath(__file__)), "franka_shadow_scene.xml")
-GUI_ROLLOUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "evaluation", "gui_rollouts")
+GUI_ROLLOUT_DIR = os.environ.get("DEXFORGEVLA_ROLLOUT_DIR") or os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "evaluation", "gui_rollouts"
+)
 DEFAULT_EGGROLL_CKPT = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "checkpoints", "eggroll_tactile_engine.pt"
 )
-DEFAULT_HARD_CASES_DIR = os.path.join(
+DEFAULT_HARD_CASES_DIR = os.environ.get("DEXFORGEVLA_HARD_CASES_DIR") or os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "evolution", "hard_cases"
 )
 
@@ -899,7 +902,10 @@ class HDViewportRenderer:
 
     def _run(self) -> None:
         import importlib
-        from mujoco.rendering.classic import gl_context as mj_gl_context
+        try:
+            from mujoco.rendering.classic import gl_context as mj_gl_context
+        except Exception:
+            import mujoco.gl_context as mj_gl_context
 
         cur_model = self.model
         max_w = max(1600, int(cur_model.vis.global_.offwidth))
@@ -917,16 +923,61 @@ class HDViewportRenderer:
                 message="Primary GLContext failed; falling back to OSMesa software rendering",
                 level=logging.WARNING,
             )
-            os.environ["MUJOCO_GL"] = "osmesa"
-            importlib.reload(mj_gl_context)
-            gl_ctx = mj_gl_context.GLContext(max_w, max_h)
-            gl_ctx.make_current()
+            try:
+                if sys.platform.startswith("linux"):
+                    os.environ["MUJOCO_GL"] = "osmesa"
+                    importlib.reload(mj_gl_context)
+                    gl_ctx = mj_gl_context.GLContext(max_w, max_h)
+                    gl_ctx.make_current()
+            except Exception as exc2:
+                log_exception(
+                    "studio.render",
+                    "HEADLESS_GL_UNAVAILABLE",
+                    exc2,
+                    message="No offscreen OpenGL context available; serving fallback frames",
+                    level=logging.WARNING,
+                )
+                gl_ctx = None
 
         default_opt = mujoco.MjvOption()
         mujoco.mjv_defaultOption(default_opt)
-        scn = mujoco.MjvScene(cur_model, maxgeom=10000)
-        mjr_ctx = mujoco.MjrContext(cur_model, mujoco.mjtFontScale.mjFONTSCALE_150.value)
-        mujoco.mjr_setBuffer(mujoco.mjtFramebuffer.mjFB_OFFSCREEN.value, mjr_ctx)
+        scn = None
+        mjr_ctx = None
+        if gl_ctx is not None:
+            try:
+                scn = mujoco.MjvScene(cur_model, maxgeom=10000)
+                mjr_ctx = mujoco.MjrContext(cur_model, mujoco.mjtFontScale.mjFONTSCALE_150.value)
+                mujoco.mjr_setBuffer(mujoco.mjtFramebuffer.mjFB_OFFSCREEN.value, mjr_ctx)
+            except Exception as exc_mjr:
+                log_exception(
+                    "studio.render",
+                    "MJR_CONTEXT_INIT_FAILED",
+                    exc_mjr,
+                    message="MjrContext failed (e.g. headless OpenGL < 1.5); serving fallback frames",
+                    level=logging.WARNING,
+                )
+                try:
+                    gl_ctx.free()
+                except Exception:
+                    pass
+                gl_ctx = None
+                scn = None
+                mjr_ctx = None
+
+        if gl_ctx is None:
+            while self.running:
+                item = self.cmd_queue.get()
+                if item is None:
+                    break
+                op = item[0]
+                if op == "reload":
+                    _, new_model, ack_q = item
+                    cur_model = new_model
+                    ack_q.put((True, None))
+                elif op == "render":
+                    _, _data, _cam, w, h, _scene_opt, _overlay_scene, res_q = item
+                    res_q.put((True, np.zeros((max(16, int(h)), max(16, int(w)), 3), dtype=np.uint8)))
+            return
 
         while self.running:
             item = self.cmd_queue.get()
@@ -1005,7 +1056,10 @@ class HDViewportRenderer:
         w = self.default_width if width is None else int(width)
         h = self.default_height if height is None else int(height)
         self.cmd_queue.put(("render", data, cam, w, h, scene_option, overlay_scene, res_q))
-        ok, payload = res_q.get()
+        try:
+            ok, payload = res_q.get(timeout=20.0)
+        except queue.Empty:
+            return np.zeros((max(16, h), max(16, w), 3), dtype=np.uint8)
         if not ok:
             raise payload  # type: ignore[misc]
         return payload  # type: ignore[return-value]
@@ -1014,7 +1068,10 @@ class HDViewportRenderer:
         self.model = model
         ack_q: "queue.Queue[Tuple[bool, object]]" = queue.Queue()
         self.cmd_queue.put(("reload", model, ack_q))
-        ok, payload = ack_q.get()
+        try:
+            ok, payload = ack_q.get(timeout=20.0)
+        except queue.Empty:
+            return
         if not ok and payload is not None:
             raise payload  # type: ignore[misc]
 
@@ -1494,6 +1551,19 @@ class PhysicsGraspStudio:
             bname = b.get("name", "")
             if bname in ("cereal_box", "juice_pack") or bname == other_mesh:
                 worldbody.remove(b)
+
+        asset_el = root.find("asset")
+        if asset_el is not None:
+            drop_prefixes = ("tex_cereal", "mat_cereal", "mesh_cereal", "tex_juice", "mat_juice", "mesh_juice")
+            other_drop = (
+                ("tex_chips", "mat_chips", "mesh_chips")
+                if target_mesh == "soda_can"
+                else ("tex_soda", "mat_soda", "mesh_soda")
+            )
+            drop_names = set(drop_prefixes + other_drop)
+            for ch in list(asset_el):
+                if ch.get("name", "") in drop_names:
+                    asset_el.remove(ch)
 
         if int(num_clutter) > 0:
             gen = ProceduralObjectGenerator(rng_seed=int(seed) + 13, wide_physics=True)
@@ -2167,11 +2237,14 @@ class PhysicsGraspStudio:
             self.last_held_hand_pre_q = None
             r_deg, p_deg, y_deg = self.resolve_pose_preset(pose_preset, roll_deg, pitch_deg, yaw_deg, seed=seed)
             self._active_usdcraft_entry = None
-            if shape_choice.startswith("soda_can"):
+            _base_dir = os.path.dirname(os.path.abspath(self.base_xml_path))
+            _soda_ok = os.path.isfile(os.path.join(_base_dir, "3d_models", "soda_can", "soda_can_v2.obj"))
+            _chips_ok = os.path.isfile(os.path.join(_base_dir, "3d_models", "Chips_packet", "10874_Chips_v1_L3.obj"))
+            if shape_choice.startswith("soda_can") and _soda_ok:
                 self.target_body_name = "soda_can"
                 self.target_shape_label = "soda_can (mesh)"
                 xml_str = self._build_mesh_scene_xml("soda_can", num_clutter, seed)
-            elif shape_choice.startswith("chips_packet"):
+            elif shape_choice.startswith("chips_packet") and _chips_ok:
                 self.target_body_name = "chips_packet"
                 self.target_shape_label = "chips_packet (mesh)"
                 xml_str = self._build_mesh_scene_xml("chips_packet", num_clutter, seed)
@@ -2184,8 +2257,13 @@ class PhysicsGraspStudio:
                 self.target_shape_label = f"{entry.category} ({entry.physics_type})"
                 xml_str = self._build_usdcraft_scene_xml(entry, num_clutter, seed, obj_x, obj_y, y_deg)
             else:
+                fallback_choice = (
+                    "cylinder_can"
+                    if shape_choice.startswith("soda_can")
+                    else ("box_flat" if shape_choice.startswith("chips_packet") else shape_choice)
+                )
                 gen = ProceduralObjectGenerator(rng_seed=int(seed), wide_physics=True)
-                target_obj = self._build_procedural_object(gen, shape_choice, name="target_item")
+                target_obj = self._build_procedural_object(gen, fallback_choice, name="target_item")
                 inj = ProceduralSceneInjector(base_xml_path=self.base_xml_path, obj_gen=gen, rng_seed=int(seed))
                 xml_str, target_obj, _, _ = inj.build_scene(
                     target_object=target_obj,

@@ -10,8 +10,9 @@ Launch:
 """
 
 import os
+import sys
 
-if "MUJOCO_GL" not in os.environ:
+if sys.platform.startswith("linux") and "MUJOCO_GL" not in os.environ:
     os.environ["MUJOCO_GL"] = "egl"
 os.environ.setdefault("CUDA_CACHE_DISABLE", "0")
 os.environ.setdefault("CUDA_CACHE_MAXSIZE", "2147483648")
