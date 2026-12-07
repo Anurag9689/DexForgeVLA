@@ -1,0 +1,20 @@
+# Initial Joint Actuator Configuration for DexGraspVLA Vision Teleoperation
+# Edit `arm_actuators` (or run `python teleop_control.py --tune_pose` or press [P] in teleop)
+# to match your seated right-arm configuration before countdown sync locks in.
+
+enabled: true
+preserve_arm_posture: true  # Keep IK elbow/shoulder close to this arm posture
+
+# 7 Franka Panda Arm Actuators (radians) matching franka_shadow_scene.xml:
+arm_actuators:
+  - -0.5461   # actuator1: Shoulder Pan (yaw) [-2.8973, +2.8973]
+  - +1.4170   # actuator2: Shoulder Lift (pitch) [-1.7628, +1.7628]
+  - +0.7140   # actuator3: Upper-Arm Roll [-2.8973, +2.8973]
+  - -2.1414   # actuator4: Elbow Flex (negative bends) [-3.0718, -0.0698]
+  - +2.7773   # actuator5: Forearm Roll [-2.8973, +2.8973]
+  - +1.4855   # actuator6: Wrist Pitch [-0.0175, +3.7525]
+  - -2.0821   # actuator7: Wrist Flange Roll [-2.8973, +2.8973]
+
+# 18 Shadow Dexterous Hand Actuators (optional; default 0.0 = open hand):
+# Order: THJ5..1 (5), FFJ4,FFJ3,FFJ0 (3), MFJ4,MFJ3,MFJ0 (3), RFJ4,RFJ3,RFJ0 (3), LFJ5,LFJ4,LFJ3,LFJ0 (4)
+hand_actuators: [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000]

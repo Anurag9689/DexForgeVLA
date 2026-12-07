@@ -1,0 +1,6 @@
+camera_preset: overhead
+orientation_mode: topdown_yaw
+gain_xy: 1.65
+gain_z: 1.4
+calibrated_z_offset_m: 0.0
+calibrated_neutral_depth_m: 0.39505666136018325
